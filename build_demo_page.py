@@ -3,7 +3,7 @@
 """Generate standalone static HTML demo page demo/index.html.
 
 Zero external JS/CSS/CDN dependencies — works offline and from any static host (e.g. GitHub Pages).
-Shows all 20 ru20 clips across all 18 model variants (including Telegram TinyASR) + 2 multilingual showcase clips (it_it_1, uz_uz_3),
+Shows all 20 ru20 clips across all 19 model variants (including Telegram TinyASR and T-Bank T-one) + 2 multilingual showcase clips (it_it_1, uz_uz_3),
 plus a collapsible block with full extended summary tables from summary_tables.md.
 """
 from __future__ import annotations
@@ -236,6 +236,7 @@ def main():
     v4_data = load_json(DATA / "gigaam_v4_ru20.json")
     whisper = load_json(DATA / "whisper_ru20.json")
     tiny_data = load_json(DATA / "tinyasr_eval.json")
+    tone_hetz = load_json(DATA / "tone_ru20_hetz1.json")
 
     ru_models: list[tuple[str, str, str, dict[str, str]]] = [
         ("GigaAM-v4 e2e (INT8)", "253 МБ", "hetz1 · onnx-asr", {k: v["hyp"] for k, v in v4_data["ru20"].items()}),
@@ -253,6 +254,7 @@ def main():
         ("Gemma 4 E2B (с языком)", "2,59 ГБ", "hetz1 · LiteRT-LM", {k: v["hyp"] for k, v in g2_ru20["lang"].items()}),
         ("Системный Google ASR", "~62 МБ", "HONOR · live, без знаков", {k: v["hyp"] for k, v in sys_ru20.items()}),
         ("zipformer-ru (вживую)", "29 МБ", "hetz1 · без знаков", {k: v["hyp"] for k, v in loc20["zipformer-ru"].items()}),
+        ("T-one (вживую, 8 кГц)", "144 МБ", "hetz1 · sherpa-onnx, без знаков", {k: v["hyp"] for k, v in tone_hetz["sherpa_onnx"]["stream_16k_internal"]["clips"].items()}),
         ("Nemotron 3.5 INT4 (560 мс)", "794 МБ", "HONOR · ORT 1.28", {k: v["hyp"] for k, v in dim["dim560"]["clips"].items()}),
         ("Nemotron 3.5 INT4 (1120 мс)", "794 МБ", "HONOR · ORT 1.28", {k: v["hyp"] for k, v in dim["dim1120"]["clips"].items()}),
         ("Whisper base (int8)", "145 МБ*", "hetz1 · faster-whisper", {k: v["hyp"] for k, v in whisper["base"].items()}),
@@ -360,7 +362,7 @@ def main():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Офлайн-ASR на Android: 22 аудиодорожки, 18 вариантов и сводные таблицы</title>
+<title>Офлайн-ASR на Android: 22 аудиодорожки, 19 вариантов и сводные таблицы</title>
 <style>
   :root {{
     --bg: #f6f7f9;
@@ -459,11 +461,11 @@ def main():
 <div class="wrap">
   <header>
     <h1>Офлайн-распознавание речи на Android: прослушка тестовых дорожек</h1>
-    <p>20 русских клипов FLEURS (<code>ru20</code>, 18 вариантов моделей, включая Telegram <code>TinyASR</code>) + 2 показательных клипа (<code>it_it_1</code>, <code>uz_uz_3</code>) для сравнения <code>GigaAM-Multilingual-v2</code> INT8/INT4 и <code>TinyASR</code>. В карточках показаны расшифровки исходного сравнительного прогона (Таблица 1) плюс HONOR INT4 на <code>it_it_1</code> и <code>uz_uz_3</code>; нативные замеры скорости, памяти и WER на Android сведены в Таблице 4а выше. *Whisper: размер FP16 <code>model.bin</code> на диске (в RAM int8); TinyASR: сжатый пакет + Silero VAD (~35,3 МБ сжатый / ~40,5 МБ расп. для <code>en-ru-uk</code>). Нормализация WER: NFKC, нижний регистр, <code>ё→е</code>, знаки препинания отброшены (ошибки включают замены, удаления и вставки).</p>
+    <p>20 русских клипов FLEURS (<code>ru20</code>, 19 вариантов моделей, включая Telegram <code>TinyASR</code> и <code>T-one</code> от Т-Банка) + 2 показательных клипа (<code>it_it_1</code>, <code>uz_uz_3</code>) для сравнения <code>GigaAM-Multilingual-v2</code> INT8/INT4 и <code>TinyASR</code>. В карточках показаны расшифровки исходного сравнительного прогона (Таблица 1) плюс HONOR INT4 на <code>it_it_1</code> и <code>uz_uz_3</code>; нативные замеры скорости, памяти и WER на Android сведены в Таблице 4а выше. *Whisper: размер FP16 <code>model.bin</code> на диске (в RAM int8); TinyASR: сжатый пакет + Silero VAD (~35,3 МБ сжатый / ~40,5 МБ расп. для <code>en-ru-uk</code>). Нормализация WER: NFKC, нижний регистр, <code>ё→е</code>, знаки препинания отброшены (ошибки включают замены, удаления и вставки).</p>
     <div class="quick-jumps"><span>Быстрый переход:</span> {jump_pills}</div>
   </header>
   <details class="summary-box">
-    <summary>Полные сводные таблицы (ru20 — 18 вариантов, 11 языков INT8/INT4, 9 общих языков, HONOR 4а/4б)</summary>
+    <summary>Полные сводные таблицы (ru20 — 19 вариантов, 11 языков INT8/INT4, 9 общих языков, HONOR 4а/4б)</summary>
     {sum_html}
   </details>
   <div class="controls">

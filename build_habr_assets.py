@@ -397,13 +397,14 @@ def write_svg_scatter(path: Path, points: list[dict]):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">',
         f'<rect width="{w}" height="{h}" rx="12" fill="#ffffff" stroke="#e5e7eb"/>',
         '<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">HONOR Pad 10 (ru20): скорость (RTF, лог. шкала) vs точность (WER)</text>',
-        '<text x="28" y="58" font-size="12.5" fill="#4b5563">17 замеров на SM7550 (Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU, TinyASR — ARM64 NEON/i8mm). Размер маркера условно отражает размер пакета.</text>',
+        '<text x="28" y="58" font-size="12.5" fill="#4b5563">18 замеров на SM7550 (Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU, TinyASR — ARM64 NEON/i8mm). Размер маркера условно отражает размер пакета.</text>',
     ]
     # legend row
     legend = [
         ("GigaAM (ORT / sherpa)", "#1d4ed8"),
         ("TinyASR (Rust, GPL-3.0)", "#059669"),
         ("zipformer-ru", "#64748b"),
+        ("T-one (8 кГц)", "#ca8a04"),
         ("Whisper (sherpa INT8)", "#ea580c"),
         ("Nemotron 3.5 INT4", "#dc2626"),
         ("Gemma 4 (LiteRT GPU)", "#7c3aed"),
@@ -411,8 +412,8 @@ def write_svg_scatter(path: Path, points: list[dict]):
     lx = 28
     for ltxt, lcol in legend:
         lines.append(f'<circle cx="{lx + 6}" cy="76" r="5.5" fill="{lcol}"/>')
-        lines.append(f'<text x="{lx + 16}" y="80" font-size="11.5" fill="#374151">{esc(ltxt)}</text>')
-        lx += 24 + len(ltxt) * 6.5
+        lines.append(f'<text x="{lx + 15}" y="80" font-size="11.2" fill="#374151">{esc(ltxt)}</text>')
+        lx += 20 + len(ltxt) * 6.0
 
     # X grid (log scale)
     for xv in [0.02, 0.03, 0.05, 0.1, 0.2, 0.3, 0.5, 0.8, 1.0]:
@@ -551,7 +552,7 @@ def write_svg_size_and_ram(path: Path, rows: list[tuple[str, float, str, float, 
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">',
         f'<rect width="{w}" height="{h}" rx="12" fill="#ffffff" stroke="#e5e7eb"/>',
         '<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Цена на устройстве: размер на диске vs память (PSS) на HONOR Pad 10</text>',
-        '<text x="28" y="58" font-size="12.5" fill="#4b5563">13 уникальных конфигураций на ru20 (сортировка по наблюдаемому PSS; меньше — легче для телефона)</text>',
+        '<text x="28" y="58" font-size="12.5" fill="#4b5563">14 уникальных конфигураций на ru20 (сортировка по наблюдаемому PSS; меньше — легче для телефона)</text>',
 
         # Column titles + ratio badges
         f'<text x="{left_x}" y="86" font-size="12.5" font-weight="700" fill="#111827">Размер пакета (МБ, 10⁶ Б)</text>',
@@ -601,10 +602,11 @@ def write_svg_size_and_ram(path: Path, rows: list[tuple[str, float, str, float, 
 
 def write_svg_first_text_timeline(path: Path, items: list[tuple[str, float, str, str]]):
     """07: Horizontal lollipop timeline — median time to first visible text in paced stream on HONOR."""
-    w, h = 960, 326
+    w = 960
     pad_l, pad_r, pad_t, pad_b = 266, 56, 86, 58
     plot_w = w - pad_l - pad_r
     row_h = 30
+    h = pad_t + len(items) * row_h + pad_b
     vmax = 6.5
 
     sx = lambda v: pad_l + plot_w * (v / vmax)
@@ -998,6 +1000,7 @@ def main():
     v4_data = load_json(DATA / "gigaam_v4_ru20.json") if (DATA / "gigaam_v4_ru20.json").exists() else None
     tiny_path = DATA / "tinyasr_eval.json"
     tiny_data = load_json(tiny_path) if tiny_path.exists() else None
+    tone_hetz = load_json(DATA / "tone_ru20_hetz1.json") if (DATA / "tone_ru20_hetz1.json").exists() else None
 
     ru20_models: list[tuple[str, dict[str, str], str]] = [
         ("GigaAM-v3 e2e (INT8)", {k: v["hyp"] for k, v in loc20["gigaam-v3"].items()}, "hetz1 CPU, sherpa-onnx"),
@@ -1018,6 +1021,8 @@ def main():
     if tiny_data:
         ru20_models.append(("TinyASR (live, en-ru-uk)", {k: v["hyp"] for k, v in tiny_data["ru20_live"].items()}, "hetz1 CPU, Rust AVX2 (GPL-3.0)"))
         ru20_models.append(("TinyASR (file, en-ru-uk)", {k: v["hyp"] for k, v in tiny_data["ru20_file"].items()}, "hetz1 CPU, Rust AVX2 (GPL-3.0)"))
+    if tone_hetz:
+        ru20_models.append(("T-one (вживую, 8 кГц)", {k: v["hyp"] for k, v in tone_hetz["sherpa_onnx"]["stream_16k_internal"]["clips"].items()}, "hetz1 CPU, sherpa-onnx, без знаков"))
     for wname, wdata in whisper_ru20.items():
         ru20_models.append((f"Whisper {wname} (int8)", {k: v["hyp"] for k, v in wdata.items()}, "hetz1 CPU, faster-whisper"))
 
@@ -1037,6 +1042,7 @@ def main():
         "Gemma 4 E2B (с языком)": "2,59 ГБ",
         "Системный Google ASR": "~62 МБ",
         "zipformer-ru (вживую)": "29 МБ",
+        "T-one (вживую, 8 кГц)": "144 МБ",
         "Nemotron 3.5 INT4 (560 мс)": "794 МБ",
         "Nemotron 3.5 INT4 (1120 мс)": "794 МБ",
         "Whisper base (int8)": "145 МБ*",
@@ -1201,6 +1207,7 @@ def main():
         ("GigaAM-Multilingual (CTC)", "225 МБ", hb["ru20"]["gigaam_ml_ctc"], "sherpa 2.0 CPU"),
         ("Whisper small (greedy)", "375 МБ", hb["ru20"]["whisper_small"], "sherpa 2.0 CPU"),
         ("zipformer-ru (вживую)", "29 МБ", hb["ru20"]["zipformer_ru"], "sherpa 2.0 CPU"),
+        ("T-one (вживую, 8 кГц)", "144 МБ", hb["ru20"]["t_one_ru"], "sherpa 2.0 CPU"),
         ("Gemma 4 E2B (с языком)", "2,59 ГБ", hb["ru20"]["gemma_e2b_gpu"], "LiteRT 0.18 GPU*"),
         ("Nemotron 3.5 INT4 (560 мс)", "794 МБ", None, "ORT 1.28 CPU"),
         ("Nemotron 3.5 INT4 (1120 мс)", "794 МБ", None, "ORT 1.28 CPU"),
@@ -1226,7 +1233,7 @@ def main():
     md += [r[2] for r in t4_rows]
     md += [
         "",
-        "*Примечания: все прогоны — в свежем процессе, 1 прогревочный клип исключён. `Gemma 4` (`LiteRT-LM 0.18.1`): текстовый декодер на `Adreno 720 GPU` (OpenCL), аудиоэнкодер на 4 потоках CPU; генерация текста — с жадным `SamplerConfig(topK=1, temp=0)` (старт указан по отдельным наблюдениям холодной и повторной загрузки: у `E4B` 23,19 с из `ru20` / 12,89 с из `ur5`, у `E2B` 15,28 с из smoke-теста / 5,98 с из `ru20`; на `ur5` с явным языком в промпте `E2B` — 27,5% WER и 5/5 арабское письмо, `E4B` — 21,9% WER и 5/5 арабское письмо). PSS снимался после клипов: кратковременные пики внутри декодирования и полная память GPU-драйвера/ускорителя могут не отражаться в PSS процесса. `Whisper` на HONOR: `sherpa-onnx 2.0.0` `int8` ONNX с `greedy_search` (на сервере `hetz1` — `faster-whisper` с `beam=5`). `TinyASR`: `en-ru-uk` ~35,3 МБ сжатый / ~40,5 МБ расп. с Silero VAD (GPL-3.0; `tinylid` 3,9 МБ — 19/20, старт 47,8 мс, медиана 72,1 мс, PSS 12,8 МиБ). Медиана 1-го ответа paced измерена на 3 WAV (`ru_ru_9`, `ru_ru_1`, `ru_ru_13`). Системный Google ASR (~62 МБ/язык): 11,1% WER на `ru20`, ~1,03× — подача в реальном темпе, не вычислительный RTF.*",
+        "*Примечания: все прогоны — в свежем процессе, 1 прогревочный клип исключён. `Gemma 4` (`LiteRT-LM 0.18.1`): текстовый декодер на `Adreno 720 GPU` (OpenCL), аудиоэнкодер на 4 потоках CPU; генерация текста — с жадным `SamplerConfig(topK=1, temp=0)` (старт указан по отдельным наблюдениям холодной и повторной загрузки: у `E4B` 23,19 с из `ru20` / 12,89 с из `ur5`, у `E2B` 15,28 с из smoke-теста / 5,98 с из `ru20`; на `ur5` с явным языком в промпте `E2B` — 27,5% WER и 5/5 арабское письмо, `E4B` — 21,9% WER и 5/5 арабское письмо). PSS снимался после клипов: кратковременные пики внутри декодирования и полная память GPU-драйвера/ускорителя могут не отражаться в PSS процесса. `Whisper` на HONOR: `sherpa-onnx 2.0.0` `int8` ONNX с `greedy_search` (на сервере `hetz1` — `faster-whisper` с `beam=5`). `TinyASR`: `en-ru-uk` ~35,3 МБ сжатый / ~40,5 МБ расп. с Silero VAD (GPL-3.0; `tinylid` 3,9 МБ — 19/20, старт 47,8 мс, медиана 72,1 мс, PSS 12,8 МиБ). `T-one` (`t-tech/T-one`, Apache 2.0): телефонная модель 8 кГц (`sherpa-onnx 2.0.0` со встроенным ресемплингом 16→8 кГц), жадный CTC без серверного 5,2-ГБ `kenlm.bin`, словарь только из 33 русских букв, пробела и `<blk>` (без пунктуации и латиницы); прогон чанками 100 мс (в таблице) и 300 мс дал одинаковый текст (20/20), WER 14,9%, RTF 0,172 и 1-й ответ 2,18 с. Медиана 1-го ответа paced измерена на 3 WAV (`ru_ru_9`, `ru_ru_1`, `ru_ru_13`). Системный Google ASR (~62 МБ/язык): 11,1% WER на `ru20`, ~1,03× — подача в реальном темпе, не вычислительный RTF.*",
         "",
         "## Таблица 4б. HONOR Pad 10 (`HEY3-W00`), прогон в приложении на одном синтетическом WAV Milena (42,814 с)",
         "",
@@ -1300,6 +1307,8 @@ def main():
         ("Nemotron 3.5 INT4 (560 мс)", {k: v["hyp"] for k, v in dim["dim560"]["clips"].items()}),
         ("Система Google ASR", {k: v["hyp"] for k, v in sys_ru20.items()}),
     ]
+    if tone_hetz:
+        sample_models.append(("T-one (вживую, 8 кГц)", {k: v["hyp"] for k, v in tone_hetz["sherpa_onnx"]["stream_16k_internal"]["clips"].items()}))
     for wn in ("base", "small", "large-v3-turbo"):
         if wn in whisper_ru20:
             sample_models.append((f"Whisper {wn}", {k: v["hyp"] for k, v in whisper_ru20[wn].items()}))
@@ -1326,6 +1335,8 @@ def main():
             return "#1d4ed8"
         if name.startswith("TinyASR"):
             return "#059669"
+        if name.startswith("T-one"):
+            return "#ca8a04"
         if name.startswith("Gemma"):
             return "#7c3aed"
         if name.startswith("Whisper"):
@@ -1337,7 +1348,7 @@ def main():
     write_svg_hbar(
         CHARTS / "01_ru20_wer.svg",
         "WER на русском наборе ru20 (FLEURS, 20 клипов, 389 слов)",
-        "Сравнение 18 вариантов (7 семейств): WER и размер файлов модели на диске (1 МБ = 10⁶ Б; меньше WER — лучше)",
+        "Сравнение 19 вариантов (8 семейств): WER и размер файлов модели на диске (1 МБ = 10⁶ Б; меньше WER — лучше)",
         [(name, sc["wer"], bar_color(name), f"({sc['w_err']}/{sc['w_tot']}) · {MODEL_SIZES[name]}") for name, sc, _ in ru20_rows],
     )
 
@@ -1372,6 +1383,7 @@ def main():
             {"label": "GigaAM-v4 e2e", "sub": f"253 МБ · {fmt_pct(hb['ru20']['gigaam_v4_e2e']['wer_pct'])}", "rtf": hb["ru20"]["gigaam_v4_e2e"]["rtf"], "wer": hb["ru20"]["gigaam_v4_e2e"]["wer_pct"], "color": "#1d4ed8", "r": 6.8, "dx": 44, "dy": 16, "anchor": "start"},
             {"label": "GigaAM-ML CTC", "sub": f"225 МБ · {fmt_pct(hb['ru20']['gigaam_ml_ctc']['wer_pct'])}", "rtf": hb["ru20"]["gigaam_ml_ctc"]["rtf"], "wer": hb["ru20"]["gigaam_ml_ctc"]["wer_pct"], "color": "#2563eb", "r": 6.5, "dx": 20, "dy": -12, "anchor": "start"},
             {"label": "zipformer-ru", "sub": f"29 МБ · {fmt_pct(hb['ru20']['zipformer_ru']['wer_pct'])}", "rtf": hb["ru20"]["zipformer_ru"]["rtf"], "wer": hb["ru20"]["zipformer_ru"]["wer_pct"], "color": "#64748b", "r": 5.2, "dx": 14, "dy": -28, "anchor": "start"},
+            {"label": "T-one (8 кГц)", "sub": f"144 МБ · {fmt_pct(hb['ru20']['t_one_ru']['wer_pct'])}", "rtf": hb["ru20"]["t_one_ru"]["rtf"], "wer": hb["ru20"]["t_one_ru"]["wer_pct"], "color": "#ca8a04", "r": 6.0, "dx": -14, "dy": 36, "anchor": "end"},
             {"label": "TinyASR live (low_cpu)", "sub": f"{fmt_pct(hb['ru20']['tinyasr_live_lowcpu']['wer_pct'])} · 4,6× RT", "rtf": hb["ru20"]["tinyasr_live_lowcpu"]["rtf"], "wer": hb["ru20"]["tinyasr_live_lowcpu"]["wer_pct"], "color": "#059669", "r": 5.2, "dx": -12, "dy": 26, "anchor": "end"},
             {"label": "TinyASR live (default)", "sub": f"{fmt_pct(hb['ru20']['tinyasr_live']['wer_pct'])} · 2,4× RT", "rtf": hb["ru20"]["tinyasr_live"]["rtf"], "wer": hb["ru20"]["tinyasr_live"]["wer_pct"], "color": "#059669", "r": 5.2, "dx": -22, "dy": -34, "anchor": "end"},
             {"label": "Whisper base", "sub": f"161 МБ · {fmt_pct(hb['ru20']['whisper_base']['wer_pct'])}", "rtf": hb["ru20"]["whisper_base"]["rtf"], "wer": hb["ru20"]["whisper_base"]["wer_pct"], "color": "#ea580c", "r": 6.0, "dx": 14, "dy": 2, "anchor": "start"},
@@ -1389,10 +1401,11 @@ def main():
     write_svg_int4_panel(CHARTS / "04_int8_vs_int4_cold_stop.svg", m8, m4)
 
 
-    # 06: Disk size vs observed peak PSS on HONOR Pad 10 (13 unique configs, sorted by PSS)
+    # 06: Disk size vs observed peak PSS on HONOR Pad 10 (14 unique configs, sorted by PSS)
     size_ram_rows = [
         ("TinyASR (en-ru-uk, GPL-3.0)", 35.3, "35 МБ*", hb["ru20"]["tinyasr_file_beam1"]["max_pss_mib"], f"{hb['ru20']['tinyasr_file_beam1']['max_pss_mib']:.0f} МиБ", "#059669"),
         ("zipformer-ru", 29.0, "29 МБ", hb["ru20"]["zipformer_ru"]["max_pss_mib"], f"{hb['ru20']['zipformer_ru']['max_pss_mib']:.0f} МиБ", "#64748b"),
+        ("T-one (8 кГц, Apache 2.0)", 144.2, "144 МБ", hb["ru20"]["t_one_ru"]["max_pss_mib"], f"{hb['ru20']['t_one_ru']['max_pss_mib']:.0f} МиБ", "#ca8a04"),
         ("GigaAM-v3 e2e", 226.0, "226 МБ", hb["ru20"]["gigaam_v3_e2e"]["max_pss_mib"], f"{hb['ru20']['gigaam_v3_e2e']['max_pss_mib']:.0f} МиБ", "#1d4ed8"),
         ("GigaAM-Multilingual (CTC)", 225.0, "225 МБ", hb["ru20"]["gigaam_ml_ctc"]["max_pss_mib"], f"{hb['ru20']['gigaam_ml_ctc']['max_pss_mib']:.0f} МиБ", "#2563eb"),
         ("GigaAM-v4 e2e", 253.0, "253 МБ", hb["ru20"]["gigaam_v4_e2e"]["max_pss_mib"], f"{hb['ru20']['gigaam_v4_e2e']['max_pss_mib']:.0f} МиБ", "#1d4ed8"),
@@ -1416,6 +1429,7 @@ def main():
             ("GigaAM-ML-v2 INT8 (847 МБ)", 1.74, "#2563eb", ""),
             ("GigaAM-ML-v2 INT4 (578 МБ)", hb["ru20"]["gigaam_v2_int4"]["first_text_paced_s"], "#2563eb", ""),
             ("Nemotron 3.5 INT4 (560 мс)", 1.93, "#dc2626", ""),
+            ("T-one (144 МБ, 8 кГц)", hb["ru20"]["t_one_ru"]["first_text_paced_s"], "#ca8a04", ""),
             ("Nemotron 3.5 INT4 (1120 мс)", 2.57, "#dc2626", ""),
             ("TinyASR live low_cpu (35 МБ)", hb["ru20"]["tinyasr_live_lowcpu"]["first_text_paced_s"], "#059669", "ждёт паузу (а файл идёт в 44× RT)"),
         ],
@@ -1454,12 +1468,12 @@ def main():
 
     # Rasterize the SVGs to crisp 2x PNGs via headless Chrome
     svg_dims = [
-        ("01_ru20_wer", 980, 746),
+        ("01_ru20_wer", 980, None),
         ("02_int8_vs_int4_11langs", 960, 470),
         ("03_honor_wer_vs_rtf", 1040, 560),
         ("04_int8_vs_int4_cold_stop", 960, 390),
-        ("06_size_and_ram", 980, 548),
-        ("07_first_text_timeline", 960, 326),
+        ("06_size_and_ram", 980, None),
+        ("07_first_text_timeline", 960, None),
         ("08_real_errors_visual", 960, 456),
         ("09_multilingual_heatmap", 960, 446),
         ("10_decision_flowchart", 1000, 500),

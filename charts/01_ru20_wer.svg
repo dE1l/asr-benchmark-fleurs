@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="746" viewBox="0 0 980 746" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
-<rect width="980" height="746" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="780" viewBox="0 0 980 780" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="980" height="780" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
 <text x="28" y="36" font-size="19" font-weight="700" fill="#111827">WER на русском наборе ru20 (FLEURS, 20 клипов, 389 слов)</text>
-<text x="28" y="58" font-size="12.5" fill="#4b5563">Сравнение 18 вариантов (7 семейств): WER и размер файлов модели на диске (1 МБ = 10⁶ Б; меньше WER — лучше)</text>
-<line x1="320.0" y1="80" x2="320.0" y2="698" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="320.0" y="718" font-size="11" fill="#6b7280" text-anchor="middle">0%</text>
-<line x1="400.8" y1="80" x2="400.8" y2="698" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="400.8" y="718" font-size="11" fill="#6b7280" text-anchor="middle">5%</text>
-<line x1="481.7" y1="80" x2="481.7" y2="698" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="481.7" y="718" font-size="11" fill="#6b7280" text-anchor="middle">10%</text>
-<line x1="562.5" y1="80" x2="562.5" y2="698" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="562.5" y="718" font-size="11" fill="#6b7280" text-anchor="middle">15%</text>
-<line x1="643.3" y1="80" x2="643.3" y2="698" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="643.3" y="718" font-size="11" fill="#6b7280" text-anchor="middle">20%</text>
-<line x1="724.2" y1="80" x2="724.2" y2="698" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="724.2" y="718" font-size="11" fill="#6b7280" text-anchor="middle">25%</text>
-<line x1="805.0" y1="80" x2="805.0" y2="698" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="805.0" y="718" font-size="11" fill="#6b7280" text-anchor="middle">30%</text>
+<text x="28" y="58" font-size="12.5" fill="#4b5563">Сравнение 19 вариантов (8 семейств): WER и размер файлов модели на диске (1 МБ = 10⁶ Б; меньше WER — лучше)</text>
+<line x1="320.0" y1="80" x2="320.0" y2="732" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="320.0" y="752" font-size="11" fill="#6b7280" text-anchor="middle">0%</text>
+<line x1="400.8" y1="80" x2="400.8" y2="732" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="400.8" y="752" font-size="11" fill="#6b7280" text-anchor="middle">5%</text>
+<line x1="481.7" y1="80" x2="481.7" y2="732" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="481.7" y="752" font-size="11" fill="#6b7280" text-anchor="middle">10%</text>
+<line x1="562.5" y1="80" x2="562.5" y2="732" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="562.5" y="752" font-size="11" fill="#6b7280" text-anchor="middle">15%</text>
+<line x1="643.3" y1="80" x2="643.3" y2="732" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="643.3" y="752" font-size="11" fill="#6b7280" text-anchor="middle">20%</text>
+<line x1="724.2" y1="80" x2="724.2" y2="732" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="724.2" y="752" font-size="11" fill="#6b7280" text-anchor="middle">25%</text>
+<line x1="805.0" y1="80" x2="805.0" y2="732" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="805.0" y="752" font-size="11" fill="#6b7280" text-anchor="middle">30%</text>
 <text x="308" y="106" font-size="12.5" fill="#1f2937" text-anchor="end">GigaAM-v4 e2e (INT8)</text>
 <rect x="320" y="92" width="58.2" height="20" rx="4" fill="#1d4ed8"/>
 <text x="386.2" y="106" font-size="12" font-weight="600" fill="#111827">3,6% (14/389) · 253 МБ</text>
@@ -61,14 +61,17 @@
 <text x="308" y="582" font-size="12.5" fill="#1f2937" text-anchor="end">zipformer-ru (вживую)</text>
 <rect x="320" y="568" width="199.5" height="20" rx="4" fill="#64748b"/>
 <text x="527.5" y="582" font-size="12" font-weight="600" fill="#111827">12,3% (48/389) · 29 МБ</text>
-<text x="308" y="616" font-size="12.5" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (560 мс)</text>
-<rect x="320" y="602" width="257.7" height="20" rx="4" fill="#dc2626"/>
-<text x="585.7" y="616" font-size="12" font-weight="600" fill="#111827">15,9% (62/389) · 794 МБ</text>
-<text x="308" y="650" font-size="12.5" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (1120 мс)</text>
-<rect x="320" y="636" width="266.0" height="20" rx="4" fill="#dc2626"/>
-<text x="594.0" y="650" font-size="12" font-weight="600" fill="#111827">16,5% (64/389) · 794 МБ</text>
-<text x="308" y="684" font-size="12.5" fill="#1f2937" text-anchor="end">Whisper base (int8)</text>
-<rect x="320" y="670" width="361.6" height="20" rx="4" fill="#ea580c"/>
-<text x="689.6" y="684" font-size="12" font-weight="600" fill="#111827">22,4% (87/389) · 145 МБ*</text>
-<text x="28" y="732" font-size="10.5" fill="#9ca3af">Источник: «Я слышу» (FLEURS, дек 2026). *Whisper: FP16 model.bin на диске (в RAM int8); TinyASR: сжатый en-ru-uk + Silero VAD (40 МБ расп.).</text>
+<text x="308" y="616" font-size="12.5" fill="#1f2937" text-anchor="end">T-one (вживую, 8 кГц)</text>
+<rect x="320" y="602" width="216.1" height="20" rx="4" fill="#ca8a04"/>
+<text x="544.1" y="616" font-size="12" font-weight="600" fill="#111827">13,4% (52/389) · 144 МБ</text>
+<text x="308" y="650" font-size="12.5" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (560 мс)</text>
+<rect x="320" y="636" width="257.7" height="20" rx="4" fill="#dc2626"/>
+<text x="585.7" y="650" font-size="12" font-weight="600" fill="#111827">15,9% (62/389) · 794 МБ</text>
+<text x="308" y="684" font-size="12.5" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (1120 мс)</text>
+<rect x="320" y="670" width="266.0" height="20" rx="4" fill="#dc2626"/>
+<text x="594.0" y="684" font-size="12" font-weight="600" fill="#111827">16,5% (64/389) · 794 МБ</text>
+<text x="308" y="718" font-size="12.5" fill="#1f2937" text-anchor="end">Whisper base (int8)</text>
+<rect x="320" y="704" width="361.6" height="20" rx="4" fill="#ea580c"/>
+<text x="689.6" y="718" font-size="12" font-weight="600" fill="#111827">22,4% (87/389) · 145 МБ*</text>
+<text x="28" y="766" font-size="10.5" fill="#9ca3af">Источник: «Я слышу» (FLEURS, дек 2026). *Whisper: FP16 model.bin на диске (в RAM int8); TinyASR: сжатый en-ru-uk + Silero VAD (40 МБ расп.).</text>
 </svg>

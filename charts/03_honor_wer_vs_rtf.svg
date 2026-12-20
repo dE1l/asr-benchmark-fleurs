@@ -1,19 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1040" height="560" viewBox="0 0 1040 560" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
 <rect width="1040" height="560" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
 <text x="28" y="36" font-size="19" font-weight="700" fill="#111827">HONOR Pad 10 (ru20): скорость (RTF, лог. шкала) vs точность (WER)</text>
-<text x="28" y="58" font-size="12.5" fill="#4b5563">17 замеров на SM7550 (Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU, TinyASR — ARM64 NEON/i8mm). Размер маркера условно отражает размер пакета.</text>
+<text x="28" y="58" font-size="12.5" fill="#4b5563">18 замеров на SM7550 (Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU, TinyASR — ARM64 NEON/i8mm). Размер маркера условно отражает размер пакета.</text>
 <circle cx="34" cy="76" r="5.5" fill="#1d4ed8"/>
-<text x="44" y="80" font-size="11.5" fill="#374151">GigaAM (ORT / sherpa)</text>
-<circle cx="194.5" cy="76" r="5.5" fill="#059669"/>
-<text x="204.5" y="80" font-size="11.5" fill="#374151">TinyASR (Rust, GPL-3.0)</text>
-<circle cx="368.0" cy="76" r="5.5" fill="#64748b"/>
-<text x="378.0" y="80" font-size="11.5" fill="#374151">zipformer-ru</text>
-<circle cx="470.0" cy="76" r="5.5" fill="#ea580c"/>
-<text x="480.0" y="80" font-size="11.5" fill="#374151">Whisper (sherpa INT8)</text>
-<circle cx="630.5" cy="76" r="5.5" fill="#dc2626"/>
-<text x="640.5" y="80" font-size="11.5" fill="#374151">Nemotron 3.5 INT4</text>
-<circle cx="765.0" cy="76" r="5.5" fill="#7c3aed"/>
-<text x="775.0" y="80" font-size="11.5" fill="#374151">Gemma 4 (LiteRT GPU)</text>
+<text x="43" y="80" font-size="11.2" fill="#374151">GigaAM (ORT / sherpa)</text>
+<circle cx="180.0" cy="76" r="5.5" fill="#059669"/>
+<text x="189.0" y="80" font-size="11.2" fill="#374151">TinyASR (Rust, GPL-3.0)</text>
+<circle cx="338.0" cy="76" r="5.5" fill="#64748b"/>
+<text x="347.0" y="80" font-size="11.2" fill="#374151">zipformer-ru</text>
+<circle cx="430.0" cy="76" r="5.5" fill="#ca8a04"/>
+<text x="439.0" y="80" font-size="11.2" fill="#374151">T-one (8 кГц)</text>
+<circle cx="528.0" cy="76" r="5.5" fill="#ea580c"/>
+<text x="537.0" y="80" font-size="11.2" fill="#374151">Whisper (sherpa INT8)</text>
+<circle cx="674.0" cy="76" r="5.5" fill="#dc2626"/>
+<text x="683.0" y="80" font-size="11.2" fill="#374151">Nemotron 3.5 INT4</text>
+<circle cx="796.0" cy="76" r="5.5" fill="#7c3aed"/>
+<text x="805.0" y="80" font-size="11.2" fill="#374151">Gemma 4 (LiteRT GPU)</text>
 <line x1="121.7" y1="92" x2="121.7" y2="486" stroke="#e5e7eb" stroke-dasharray="3,3"/>
 <text x="121.7" y="506" font-size="11" fill="#6b7280" text-anchor="middle">0,02</text>
 <line x1="204.7" y1="92" x2="204.7" y2="486" stroke="#e5e7eb" stroke-dasharray="3,3"/>
@@ -57,6 +59,7 @@
 <circle cx="310.6" cy="427.5" r="6.8" fill="#1d4ed8" fill-opacity="0.88" stroke="#ffffff" stroke-width="2"/>
 <circle cx="321.5" cy="345.8" r="6.5" fill="#2563eb" fill-opacity="0.88" stroke="#ffffff" stroke-width="2"/>
 <circle cx="356.7" cy="299.0" r="5.2" fill="#64748b" fill-opacity="0.88" stroke="#ffffff" stroke-width="2"/>
+<circle cx="562.9" cy="260.1" r="6.0" fill="#ca8a04" fill-opacity="0.88" stroke="#ffffff" stroke-width="2"/>
 <circle cx="609.3" cy="384.8" r="5.2" fill="#059669" fill-opacity="0.88" stroke="#ffffff" stroke-width="2"/>
 <circle cx="743.1" cy="384.8" r="5.2" fill="#059669" fill-opacity="0.88" stroke="#ffffff" stroke-width="2"/>
 <circle cx="620.4" cy="135.3" r="6.0" fill="#ea580c" fill-opacity="0.88" stroke="#ffffff" stroke-width="2"/>
@@ -86,6 +89,9 @@
 <line x1="356.7" y1="299.0" x2="366.7" y2="268.0" stroke="#9ca3af" stroke-width="1"/>
 <text x="370.7" y="271.0" font-size="11.5" font-weight="700" fill="#111827" text-anchor="start">zipformer-ru</text>
 <text x="370.7" y="284.0" font-size="10" fill="#4b5563" text-anchor="start">29 МБ · 12,3%</text>
+<line x1="562.9" y1="260.1" x2="552.9" y2="293.1" stroke="#9ca3af" stroke-width="1"/>
+<text x="548.9" y="296.1" font-size="11.5" font-weight="700" fill="#111827" text-anchor="end">T-one (8 кГц)</text>
+<text x="548.9" y="309.1" font-size="10" fill="#4b5563" text-anchor="end">144 МБ · 14,9%</text>
 <line x1="609.3" y1="384.8" x2="601.3" y2="407.8" stroke="#9ca3af" stroke-width="1"/>
 <text x="597.3" y="410.8" font-size="11.5" font-weight="700" fill="#111827" text-anchor="end">TinyASR live (low_cpu)</text>
 <text x="597.3" y="423.8" font-size="10" fill="#4b5563" text-anchor="end">6,7% · 4,6× RT</text>
