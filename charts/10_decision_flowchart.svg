@@ -40,7 +40,7 @@
 <line x1="46" y1="374" x2="310" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
 <text x="46" y="396" font-size="13.5" font-weight="700" fill="#059669">→ TinyASR (движок Telegram)</text>
 <text x="46" y="418" font-size="11.2" font-weight="600" fill="#1f2937">35 МБ* · 52 МиБ RAM · 44× RT</text>
-<text x="46" y="438" font-size="10.2" fill="#4b5563">Задавать язык явно; в live ждёт паузу (5,7 с)</text>
+<text x="46" y="438" font-size="10.2" fill="#4b5563">Задавать язык явно; 6,7–6,9% WER на RU</text>
 <rect x="352" y="318" width="296" height="138" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
 <rect x="364" y="318" width="272" height="4" rx="2" fill="#7c3aed"/>
 <text x="368" y="346" font-size="13.5" font-weight="700" fill="#0f172a">Уже есть LLM (20+ языков)</text>

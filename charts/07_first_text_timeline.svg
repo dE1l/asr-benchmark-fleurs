@@ -1,51 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="354" viewBox="0 0 960 354" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
-<rect width="960" height="354" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 960 384" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="960" height="384" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
 <text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Через сколько секунд появляется первое слово в потоке</text>
 <text x="28" y="58" font-size="12.5" fill="#4b5563">HONOR Pad 10, подача аудио в реальном темпе (paced), медиана по 3 WAV (ru_ru_9, ru_ru_1, ru_ru_13)</text>
-<line x1="266.0" y1="80" x2="266.0" y2="296" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="266.0" y="314" font-size="11" fill="#6b7280" text-anchor="middle">0 с</text>
-<line x1="364.2" y1="80" x2="364.2" y2="296" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="364.2" y="314" font-size="11" fill="#6b7280" text-anchor="middle">1 с</text>
-<line x1="462.3" y1="80" x2="462.3" y2="296" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="462.3" y="314" font-size="11" fill="#6b7280" text-anchor="middle">2 с</text>
-<line x1="560.5" y1="80" x2="560.5" y2="296" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="560.5" y="314" font-size="11" fill="#6b7280" text-anchor="middle">3 с</text>
-<line x1="658.6" y1="80" x2="658.6" y2="296" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="658.6" y="314" font-size="11" fill="#6b7280" text-anchor="middle">4 с</text>
-<line x1="756.8" y1="80" x2="756.8" y2="296" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="756.8" y="314" font-size="11" fill="#6b7280" text-anchor="middle">5 с</text>
-<line x1="854.9" y1="80" x2="854.9" y2="296" stroke="#e5e7eb" stroke-dasharray="3,3"/>
-<text x="854.9" y="314" font-size="11" fill="#6b7280" text-anchor="middle">6 с</text>
+<line x1="266.0" y1="80" x2="266.0" y2="326" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="266.0" y="344" font-size="11" fill="#6b7280" text-anchor="middle">0 с</text>
+<line x1="369.0" y1="80" x2="369.0" y2="326" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="369.0" y="344" font-size="11" fill="#6b7280" text-anchor="middle">0,5 с</text>
+<line x1="472.0" y1="80" x2="472.0" y2="326" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="472.0" y="344" font-size="11" fill="#6b7280" text-anchor="middle">1 с</text>
+<line x1="575.0" y1="80" x2="575.0" y2="326" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="575.0" y="344" font-size="11" fill="#6b7280" text-anchor="middle">1,5 с</text>
+<line x1="678.0" y1="80" x2="678.0" y2="326" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="678.0" y="344" font-size="11" fill="#6b7280" text-anchor="middle">2 с</text>
+<line x1="781.0" y1="80" x2="781.0" y2="326" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="781.0" y="344" font-size="11" fill="#6b7280" text-anchor="middle">2,5 с</text>
+<line x1="884.0" y1="80" x2="884.0" y2="326" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="884.0" y="344" font-size="11" fill="#6b7280" text-anchor="middle">3 с</text>
 <text x="252" y="105" font-size="12" fill="#1f2937" text-anchor="end">zipformer-ru (29 МБ)</text>
-<line x1="266" y1="101" x2="423.1" y2="101" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
-<circle cx="423.1" cy="101" r="7" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
-<text x="436.1" y="105" font-size="12" font-weight="700" fill="#111827">1,60 с</text>
-<text x="252" y="135" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-ML-v2 INT8 (847 МБ)</text>
-<line x1="266" y1="131" x2="436.8" y2="131" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
-<circle cx="436.8" cy="131" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
-<text x="449.8" y="135" font-size="12" font-weight="700" fill="#111827">1,74 с</text>
-<text x="252" y="165" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-ML-v2 INT4 (578 МБ)</text>
-<line x1="266" y1="161" x2="448.5" y2="161" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
-<circle cx="448.5" cy="161" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
-<text x="461.5" y="165" font-size="12" font-weight="700" fill="#111827">1,86 с</text>
-<text x="252" y="195" font-size="12" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (560 мс)</text>
-<line x1="266" y1="191" x2="455.4" y2="191" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
-<circle cx="455.4" cy="191" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
-<text x="468.4" y="195" font-size="12" font-weight="700" fill="#111827">1,93 с</text>
-<text x="252" y="225" font-size="12" fill="#1f2937" text-anchor="end">T-one (144 МБ, 8 кГц)</text>
-<line x1="266" y1="221" x2="461.4" y2="221" stroke="#ca8a04" stroke-width="4" stroke-linecap="round"/>
-<circle cx="461.4" cy="221" r="7" fill="#ca8a04" stroke="#ffffff" stroke-width="2"/>
-<text x="474.4" y="225" font-size="12" font-weight="700" fill="#111827">1,99 с</text>
-<text x="252" y="255" font-size="12" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (1120 мс)</text>
-<line x1="266" y1="251" x2="518.3" y2="251" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
-<circle cx="518.3" cy="251" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
-<text x="531.3" y="255" font-size="12" font-weight="700" fill="#111827">2,57 с</text>
-<text x="252" y="285" font-size="12" fill="#1f2937" text-anchor="end">TinyASR live low_cpu (35 МБ)</text>
-<line x1="266" y1="281" x2="827.2" y2="281" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
-<circle cx="827.2" cy="281" r="7" fill="#059669" stroke="#ffffff" stroke-width="2"/>
-<text x="840.2" y="285" font-size="12" font-weight="700" fill="#111827">5,72 с</text>
-<line x1="726" y1="262" x2="726" y2="278" stroke="#10b981" stroke-width="1.3" stroke-dasharray="3,2"/>
-<rect x="592" y="240" width="268" height="22" rx="6" fill="#ecfdf5" stroke="#10b981"/>
-<text x="726" y="255" font-size="10.5" font-weight="700" fill="#065f46" text-anchor="middle">ждёт паузу (а файл идёт в 44× RT)</text>
-<text x="28" y="340" font-size="10.5" fill="#6b7280">Источник: honor_ru20_bench.json и comparison.json. Левее — быстрее первый отклик. TinyASR в файловом режиме идёт в 44× RT, но в live ждёт паузу.</text>
+<line x1="266" y1="101" x2="595.8" y2="101" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="595.8" cy="101" r="7" fill="#64748b" stroke="#ffffff" stroke-width="2"/>
+<text x="608.8" y="105" font-size="12" font-weight="700" fill="#111827">1,60 с</text>
+<text x="252" y="135" font-size="12" fill="#1f2937" text-anchor="end">TinyASR live low_cpu (35 МБ)</text>
+<line x1="266" y1="131" x2="616.2" y2="131" stroke="#10b981" stroke-width="4" stroke-linecap="round"/>
+<circle cx="616.2" cy="131" r="7" fill="#10b981" stroke="#ffffff" stroke-width="2"/>
+<text x="629.2" y="135" font-size="12" font-weight="700" fill="#111827">1,70 с</text>
+<text x="252" y="165" font-size="12" fill="#1f2937" text-anchor="end">TinyASR live default (35 МБ)</text>
+<line x1="266" y1="161" x2="624.2" y2="161" stroke="#059669" stroke-width="4" stroke-linecap="round"/>
+<circle cx="624.2" cy="161" r="7" fill="#059669" stroke="#ffffff" stroke-width="2"/>
+<text x="637.2" y="165" font-size="12" font-weight="700" fill="#111827">1,74 с</text>
+<text x="252" y="195" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-ML-v2 INT8 (847 МБ)</text>
+<line x1="266" y1="191" x2="624.4" y2="191" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<circle cx="624.4" cy="191" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text x="637.4" y="195" font-size="12" font-weight="700" fill="#111827">1,74 с</text>
+<text x="252" y="225" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-ML-v2 INT4 (578 МБ)</text>
+<line x1="266" y1="221" x2="649.0" y2="221" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<circle cx="649.0" cy="221" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+<text x="662.0" y="225" font-size="12" font-weight="700" fill="#111827">1,86 с</text>
+<text x="252" y="255" font-size="12" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (560 мс)</text>
+<line x1="266" y1="251" x2="663.6" y2="251" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<circle cx="663.6" cy="251" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<text x="676.6" y="255" font-size="12" font-weight="700" fill="#111827">1,93 с</text>
+<text x="252" y="285" font-size="12" fill="#1f2937" text-anchor="end">T-one (144 МБ, 8 кГц)</text>
+<line x1="266" y1="281" x2="676.1" y2="281" stroke="#ca8a04" stroke-width="4" stroke-linecap="round"/>
+<circle cx="676.1" cy="281" r="7" fill="#ca8a04" stroke="#ffffff" stroke-width="2"/>
+<text x="689.1" y="285" font-size="12" font-weight="700" fill="#111827">1,99 с</text>
+<text x="252" y="315" font-size="12" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4 (1120 мс)</text>
+<line x1="266" y1="311" x2="795.4" y2="311" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<circle cx="795.4" cy="311" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<text x="808.4" y="315" font-size="12" font-weight="700" fill="#111827">2,57 с</text>
+<text x="28" y="370" font-size="10.5" fill="#6b7280">Источник: honor_ru20_bench.json и comparison.json. Левее — быстрее первый отклик (у TinyASR — Event::Partial; фиксация фразы Commit идёт на паузе).</text>
 </svg>

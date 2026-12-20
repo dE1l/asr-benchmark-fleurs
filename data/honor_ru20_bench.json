@@ -1016,11 +1016,17 @@
           "pss_kib": 52856
         }
       },
-      "first_text_paced_s": 5.718,
+      "first_text_paced_s": 1.7,
       "first_text_paced_all_s": [
-        3.904,
-        5.718,
-        10.268
+        1.6,
+        1.7,
+        3.255
+      ],
+      "first_commit_paced_s": 5.695,
+      "first_commit_paced_all_s": [
+        3.845,
+        5.695,
+        10.196
       ]
     },
     "tinyasr_live": {
@@ -1164,7 +1170,19 @@
           "decode_sec": 4.009376,
           "pss_kib": 52856
         }
-      }
+      },
+      "first_text_paced_s": 1.739,
+      "first_text_paced_all_s": [
+        1.442,
+        1.739,
+        3.576
+      ],
+      "first_commit_paced_s": 5.563,
+      "first_commit_paced_all_s": [
+        3.825,
+        5.563,
+        10.16
+      ]
     },
     "zipformer_ru": {
       "display_name": "zipformer-ru (вживую)",

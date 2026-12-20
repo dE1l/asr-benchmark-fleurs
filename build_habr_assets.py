@@ -603,11 +603,17 @@ def write_svg_size_and_ram(path: Path, rows: list[tuple[str, float, str, float, 
 def write_svg_first_text_timeline(path: Path, items: list[tuple[str, float, str, str]]):
     """07: Horizontal lollipop timeline — median time to first visible text in paced stream on HONOR."""
     w = 960
-    pad_l, pad_r, pad_t, pad_b = 266, 56, 86, 58
+    pad_l, pad_r, pad_t, pad_b = 266, 76, 86, 58
     plot_w = w - pad_l - pad_r
     row_h = 30
     h = pad_t + len(items) * row_h + pad_b
-    vmax = 6.5
+    max_v = max((v for _, v, _, _ in items), default=2.0)
+    if max_v <= 2.8:
+        vmax = 3.0
+        ticks = [i * 0.5 for i in range(0, 7)]
+    else:
+        vmax = float(math.ceil(max_v + 0.5))
+        ticks = [float(i) for i in range(0, int(vmax) + 1)]
 
     sx = lambda v: pad_l + plot_w * (v / vmax)
 
@@ -618,10 +624,11 @@ def write_svg_first_text_timeline(path: Path, items: list[tuple[str, float, str,
         '<text x="28" y="58" font-size="12.5" fill="#4b5563">HONOR Pad 10, подача аудио в реальном темпе (paced), медиана по 3 WAV (ru_ru_9, ru_ru_1, ru_ru_13)</text>',
     ]
 
-    for t in range(0, 7):
+    for t in ticks:
         x = sx(t)
+        tick_lbl = f"{int(t)} с" if float(t).is_integer() else f"{fmt_num(t, 1)} с"
         lines.append(f'<line x1="{x:.1f}" y1="{pad_t - 6}" x2="{x:.1f}" y2="{pad_t + len(items) * row_h}" stroke="#e5e7eb" stroke-dasharray="3,3"/>')
-        lines.append(f'<text x="{x:.1f}" y="{pad_t + len(items) * row_h + 18}" font-size="11" fill="#6b7280" text-anchor="middle">{t} с</text>')
+        lines.append(f'<text x="{x:.1f}" y="{pad_t + len(items) * row_h + 18}" font-size="11" fill="#6b7280" text-anchor="middle">{esc(tick_lbl)}</text>')
 
     for i, (label, val, color, note) in enumerate(items):
         cy = pad_t + i * row_h + 15
@@ -632,14 +639,9 @@ def write_svg_first_text_timeline(path: Path, items: list[tuple[str, float, str,
         val_txt = fmt_num(val, 2) + " с"
         lines.append(f'<text x="{cx + 13:.1f}" y="{cy + 4}" font-size="12" font-weight="700" fill="#111827">{esc(val_txt)}</text>')
         if note:
-            # Place callout to the right of Nemotron 2,57 s label with a short leader to TinyASR line
-            bx = 592
-            by = cy - 41
-            lines.append(f'<line x1="726" y1="{by + 22}" x2="726" y2="{cy - 3}" stroke="#10b981" stroke-width="1.3" stroke-dasharray="3,2"/>')
-            lines.append(f'<rect x="{bx}" y="{by}" width="268" height="22" rx="6" fill="#ecfdf5" stroke="#10b981"/>')
-            lines.append(f'<text x="{bx + 134}" y="{by + 15}" font-size="10.5" font-weight="700" fill="#065f46" text-anchor="middle">{esc(note)}</text>')
+            lines.append(f'<text x="{cx + 66:.1f}" y="{cy + 4}" font-size="10.5" fill="#6b7280">{esc(note)}</text>')
 
-    lines.append(f'<text x="28" y="{h - 14}" font-size="10.5" fill="#6b7280">Источник: honor_ru20_bench.json и comparison.json. Левее — быстрее первый отклик. TinyASR в файловом режиме идёт в 44× RT, но в live ждёт паузу.</text>')
+    lines.append(f'<text x="28" y="{h - 14}" font-size="10.5" fill="#6b7280">Источник: honor_ru20_bench.json и comparison.json. Левее — быстрее первый отклик (у TinyASR — Event::Partial; фиксация фразы Commit идёт на паузе).</text>')
     lines.append("</svg>")
     path.write_text("\n".join(lines), encoding="utf-8")
 
@@ -889,7 +891,7 @@ def write_svg_decision_flowchart(path: Path):
         ("#1d4ed8", "#eff6ff", "Русский или RU + EN", "новый проект, лучший выбор", "GigaAM-v4 e2e + zipformer-ru", "253 + 29 МБ · 3,9% RU / 4,8% EN", "MIT, 20× RT; в редких брендах ошибается"),
         ("#2563eb", "#eff6ff", "Только русский (уже в проде)", "готовый sherpa-onnx, меньше RAM", "GigaAM-v3 e2e", "226 МБ · 4,1% WER · 404 МиБ RAM", "F1 пункт. 91,6%; нет смысла срочно мигрировать"),
         ("#0284c7", "#f0f9ff", "Русский + СНГ (kk/ky/uz)", "поток со знаками, 21 язык", "GigaAM-ML-v2 INT4", "578 МБ · 7,4% (11 яз.) · 160 мс", "Экономит ~224 МиБ vs INT8; следить за цифрами"),
-        ("#059669", "#ecfdf5", "GPL-3.0, минимум веса", "мало RAM и слабый CPU", "TinyASR (движок Telegram)", "35 МБ* · 52 МиБ RAM · 44× RT", "Задавать язык явно; в live ждёт паузу (5,7 с)"),
+        ("#059669", "#ecfdf5", "GPL-3.0, минимум веса", "мало RAM и слабый CPU", "TinyASR (движок Telegram)", "35 МБ* · 52 МиБ RAM · 44× RT", "Задавать язык явно; 6,7–6,9% WER на RU"),
         ("#7c3aed", "#faf5ff", "Уже есть LLM (20+ языков)", "или критичны IT-термины", "Gemma 4 E4B (LiteRT GPU)", "3,66 ГБ · 5,4% RU · F1 92,3%", "Обязательно указывать язык в промпте!"),
         ("#ea580c", "#fff7ed", "До ~100 языков без LLM", "офлайн и приличная точность", "Whisper large-v3-turbo", "1,04 ГБ · 4,9% RU · RTF 0,84", "2 181 МиБ PSS; проверять нарезку >30 с"),
     ]
@@ -1233,7 +1235,23 @@ def main():
     md += [r[2] for r in t4_rows]
     md += [
         "",
-        "*Примечания: все прогоны — в свежем процессе, 1 прогревочный клип исключён. `Gemma 4` (`LiteRT-LM 0.18.1`): текстовый декодер на `Adreno 720 GPU` (OpenCL), аудиоэнкодер на 4 потоках CPU; генерация текста — с жадным `SamplerConfig(topK=1, temp=0)` (старт указан по отдельным наблюдениям холодной и повторной загрузки: у `E4B` 23,19 с из `ru20` / 12,89 с из `ur5`, у `E2B` 15,28 с из smoke-теста / 5,98 с из `ru20`; на `ur5` с явным языком в промпте `E2B` — 27,5% WER и 5/5 арабское письмо, `E4B` — 21,9% WER и 5/5 арабское письмо). PSS снимался после клипов: кратковременные пики внутри декодирования и полная память GPU-драйвера/ускорителя могут не отражаться в PSS процесса. `Whisper` на HONOR: `sherpa-onnx 2.0.0` `int8` ONNX с `greedy_search` (на сервере `hetz1` — `faster-whisper` с `beam=5`). `TinyASR`: `en-ru-uk` ~35,3 МБ сжатый / ~40,5 МБ расп. с Silero VAD (GPL-3.0; `tinylid` 3,9 МБ — 19/20, старт 47,8 мс, медиана 72,1 мс, PSS 12,8 МиБ). `T-one` (`t-tech/T-one`, Apache 2.0): телефонная модель 8 кГц (`sherpa-onnx 2.0.0` со встроенным ресемплингом 16→8 кГц), жадный CTC без серверного 5,2-ГБ `kenlm.bin`, словарь только из 33 русских букв, пробела и `<blk>` (без пунктуации и латиницы); прогон чанками 100 мс (в таблице) и 300 мс дал одинаковый текст (20/20), WER 14,9%, RTF 0,172 и 1-й ответ 2,18 с. Медиана 1-го ответа paced измерена на 3 WAV (`ru_ru_9`, `ru_ru_1`, `ru_ru_13`). Системный Google ASR (~62 МБ/язык): 11,1% WER на `ru20`, ~1,03× — подача в реальном темпе, не вычислительный RTF.*",
+        (
+            "*Примечания: все прогоны — в свежем процессе, 1 прогревочный клип исключён. "
+            "`Gemma 4` (`LiteRT-LM 0.18.1`): текстовый декодер на `Adreno 720 GPU` (OpenCL), аудиоэнкодер на 4 потоках CPU; "
+            "генерация текста — с жадным `SamplerConfig(topK=1, temp=0)` (старт указан по отдельным наблюдениям холодной и повторной загрузки: "
+            "у `E4B` 23,19 с из `ru20` / 12,89 с из `ur5`, у `E2B` 15,28 с из smoke-теста / 5,98 с из `ru20`; "
+            "на `ur5` с явным языком в промпте `E2B` — 27,5% WER и 5/5 арабское письмо, `E4B` — 21,9% WER и 5/5 арабское письмо). "
+            "PSS снимался после клипов: кратковременные пики внутри декодирования и полная память GPU-драйвера/ускорителя могут не отражаться в PSS процесса. "
+            "`Whisper` на HONOR: `sherpa-onnx 2.0.0` `int8` ONNX с `greedy_search` (на сервере `hetz1` — `faster-whisper` с `beam=5`). "
+            "`TinyASR`: `en-ru-uk` ~35,3 МБ сжатый / ~40,5 МБ расп. с Silero VAD (GPL-3.0; `tinylid` 3,9 МБ — 19/20, старт 47,8 мс, медиана 72,1 мс, PSS 12,8 МиБ); "
+            "в колонке «1-й ответ paced» для TinyASR указано появление первого видимого текста (`Event::Partial`), "
+            "тогда как фиксация целого предложения (`Event::Commit`) идёт на паузе (медиана 5,56 с в `default` и 5,69 с в `low_cpu`). "
+            "`T-one` (`t-tech/T-one`, Apache 2.0): телефонная модель 8 кГц (`sherpa-onnx 2.0.0` со встроенным ресемплингом 16→8 кГц), "
+            "жадный CTC без серверного 5,2-ГБ `kenlm.bin`, словарь только из 33 русских букв, пробела и `<blk>` (без пунктуации и латиницы); "
+            "прогон чанками 100 мс (в таблице) и 300 мс дал одинаковый текст (20/20), WER 14,9%, RTF 0,172 и 1-й ответ 2,18 с. "
+            "Медиана 1-го ответа paced измерена на 3 WAV (`ru_ru_9`, `ru_ru_1`, `ru_ru_13`). "
+            "Системный Google ASR (~62 МБ/язык): 11,1% WER на `ru20`, ~1,03× — подача в реальном темпе, не вычислительный RTF.*"
+        ),
         "",
         "## Таблица 4б. HONOR Pad 10 (`HEY3-W00`), прогон в приложении на одном синтетическом WAV Milena (42,814 с)",
         "",
@@ -1422,18 +1440,20 @@ def main():
     write_svg_size_and_ram(CHARTS / "06_size_and_ram.svg", size_ram_rows)
 
     # 07: Time to first visible text in paced stream on HONOR
-    write_svg_first_text_timeline(
-        CHARTS / "07_first_text_timeline.svg",
+    first_text_items = sorted(
         [
             ("zipformer-ru (29 МБ)", hb["ru20"]["zipformer_ru"]["first_text_paced_s"], "#64748b", ""),
+            ("TinyASR live low_cpu (35 МБ)", hb["ru20"]["tinyasr_live_lowcpu"]["first_text_paced_s"], "#10b981", ""),
+            ("TinyASR live default (35 МБ)", hb["ru20"]["tinyasr_live"]["first_text_paced_s"], "#059669", ""),
             ("GigaAM-ML-v2 INT8 (847 МБ)", 1.74, "#2563eb", ""),
             ("GigaAM-ML-v2 INT4 (578 МБ)", hb["ru20"]["gigaam_v2_int4"]["first_text_paced_s"], "#2563eb", ""),
             ("Nemotron 3.5 INT4 (560 мс)", 1.93, "#dc2626", ""),
             ("T-one (144 МБ, 8 кГц)", hb["ru20"]["t_one_ru"]["first_text_paced_s"], "#ca8a04", ""),
             ("Nemotron 3.5 INT4 (1120 мс)", 2.57, "#dc2626", ""),
-            ("TinyASR live low_cpu (35 МБ)", hb["ru20"]["tinyasr_live_lowcpu"]["first_text_paced_s"], "#059669", "ждёт паузу (а файл идёт в 44× RT)"),
         ],
+        key=lambda x: x[1],
     )
+    write_svg_first_text_timeline(CHARTS / "07_first_text_timeline.svg", first_text_items)
 
     # 08: Compact 2x2 real errors visual (short before -> after pills)
     write_svg_real_errors_visual(CHARTS / "08_real_errors_visual.svg")

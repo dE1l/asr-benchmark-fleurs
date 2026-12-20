@@ -300,7 +300,9 @@ def main() -> None:
         hm = hd["meta"]
         print(f"\n=== HONOR PAD 10 ({honor_path.name}) ===")
         print(f"device={hm['device']} arch={hm['arch']} threads={hm['threads']}")
-        for mn in ["tinyasr_file", "tinyasr_file_beam1", "tinyasr_live_lowcpu", "tinyasr_live", "tinyasr_live_lowcpu_paced", "tinylid_ru20"]:
+        for mn in ["tinyasr_file", "tinyasr_file_beam1", "tinyasr_live_lowcpu", "tinyasr_live", "tinyasr_live_lowcpu_paced", "tinyasr_live_paced", "tinylid_ru20"]:
+            if mn not in hd["modes"]:
+                continue
             obj = hd["modes"][mn]
             hdr, rows = obj["header"], obj["clips"]
             max_pss = max(r["pss_kib"] for r in rows) / 1024.0
@@ -308,9 +310,13 @@ def main() -> None:
                 ok = sum(r["top_lang"] == "ru" for r in rows)
                 med = statistics.median(r["decode_sec"] * 1000.0 for r in rows)
                 print(f"  {mn:24s}: {ok}/{len(rows)}, init={hdr['session_init_s']*1000:.1f} ms, med={med:.1f} ms, max_pss={max_pss:.1f} MiB")
-            elif mn == "tinyasr_live_lowcpu_paced":
+            elif mn in ("tinyasr_live_lowcpu_paced", "tinyasr_live_paced"):
                 fts = sorted(r["first_text_s"] for r in rows)
-                print(f"  {mn:24s}: init={hdr['session_init_s']:.3f}s, first_text={[round(x, 2) for x in fts]}, med={statistics.median(fts):.2f}s, max_pss={max_pss:.1f} MiB")
+                extra = ""
+                if all("first_commit_s" in r for r in rows):
+                    fcs = sorted(r["first_commit_s"] for r in rows)
+                    extra = f", first_commit={[round(x, 2) for x in fcs]}, commit_med={statistics.median(fcs):.2f}s"
+                print(f"  {mn:24s}: init={hdr['session_init_s']:.3f}s, first_text={[round(x, 2) for x in fts]}, med={statistics.median(fts):.2f}s{extra}, max_pss={max_pss:.1f} MiB")
             else:
                 sm = score_set(ru20_refs, {r["clip"]: r["hyp"] for r in rows}, ru20_ids)
                 tm = sum(r["decode_sec"] for r in rows)
