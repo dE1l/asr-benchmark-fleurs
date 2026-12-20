@@ -1,0 +1,5 @@
+{"header":true,"model":"live_lowcpu_paced","tinyasr_version":9,"model_langs":["en","ru","uk"],"langs_arg":"ru","threads":4,"session_init_s":0.240141,"pss_init_kib":50740}
+{"clip":"ru_ru_9","warmup":true,"audio_sec":5.940000,"decode_sec":6.227366,"first_text_s":5.675225,"pss_kib":52472,"hyp":"Не оскверняйте это место, нанося или выцарапывая граффити на объекты вокруг."}
+{"clip":"ru_ru_9","warmup":false,"audio_sec":5.940000,"decode_sec":6.218827,"first_text_s":5.718218,"pss_kib":52472,"hyp":"Не оскверняйте это место, нанося или выцарапывая граффити на объекты вокруг."}
+{"clip":"ru_ru_1","warmup":false,"audio_sec":11.520000,"decode_sec":11.827046,"first_text_s":10.268477,"pss_kib":52840,"hyp":"Мадагаскар намного больше других и является самобытным континентом в том, что касается дикой природы."}
+{"clip":"ru_ru_13","warmup":false,"audio_sec":9.180000,"decode_sec":9.491625,"first_text_s":3.903526,"pss_kib":52692,"hyp":"Также может быть выгодно купить вилл-карт. Которая позволяет посещать национальные парки ЮАР, либо выброшно, либо все."}

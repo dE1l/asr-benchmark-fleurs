@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="548" viewBox="0 0 980 548" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="980" height="548" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Цена на устройстве: размер на диске vs память (PSS) на HONOR Pad 10</text>
+<text x="28" y="58" font-size="12.5" fill="#4b5563">13 уникальных конфигураций на ru20 (сортировка по наблюдаемому PSS; меньше — легче для телефона)</text>
+<text x="242" y="86" font-size="12.5" font-weight="700" fill="#111827">Размер пакета (МБ, 10⁶ Б)</text>
+<rect x="420" y="71" width="136" height="20" rx="10" fill="#f3e8ff" stroke="#d8b4fe"/>
+<text x="488" y="85" font-size="10.5" font-weight="700" fill="#6b21a8" text-anchor="middle">126× (29 МБ vs 3,66 ГБ)</text>
+<text x="602" y="86" font-size="12.5" font-weight="700" fill="#111827">Макс. набл. PSS (МиБ)</text>
+<rect x="764" y="71" width="144" height="20" rx="10" fill="#ffedd5" stroke="#fdba74"/>
+<text x="836" y="85" font-size="10.5" font-weight="700" fill="#9a3412" text-anchor="middle">42× (52 vs 2 181 МиБ)</text>
+<line x1="242.0" y1="98" x2="242.0" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="242.0" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">0</text>
+<line x1="322.8" y1="98" x2="322.8" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="322.8" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">1 ГБ</text>
+<line x1="403.5" y1="98" x2="403.5" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="403.5" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">2 ГБ</text>
+<line x1="484.3" y1="98" x2="484.3" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="484.3" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">3 ГБ</text>
+<line x1="602.0" y1="98" x2="602.0" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="602.0" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">0</text>
+<line x1="667.6" y1="98" x2="667.6" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="667.6" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">500</text>
+<line x1="733.2" y1="98" x2="733.2" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="733.2" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">1000</text>
+<line x1="798.9" y1="98" x2="798.9" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="798.9" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">1500</text>
+<line x1="864.5" y1="98" x2="864.5" y2="494" stroke="#e5e7eb" stroke-dasharray="3,3"/>
+<text x="864.5" y="510" font-size="10.5" fill="#6b7280" text-anchor="middle">2000</text>
+<rect x="20" y="105" width="940" height="28" rx="4" fill="#f9fafb"/>
+<text x="228" y="123" font-size="12" fill="#1f2937" text-anchor="end">TinyASR (en-ru-uk, GPL-3.0)</text>
+<rect x="242" y="110" width="3.0" height="17" rx="3.5" fill="#059669" fill-opacity="0.72"/>
+<text x="251.0" y="123" font-size="10.5" font-weight="600" fill="#374151">35 МБ*</text>
+<rect x="602" y="110" width="6.8" height="17" rx="3.5" fill="#059669"/>
+<text x="614.8" y="123" font-size="10.5" font-weight="600" fill="#111827">52 МиБ</text>
+<text x="228" y="153" font-size="12" fill="#1f2937" text-anchor="end">zipformer-ru</text>
+<rect x="242" y="140" width="3.0" height="17" rx="3.5" fill="#64748b" fill-opacity="0.72"/>
+<text x="251.0" y="153" font-size="10.5" font-weight="600" fill="#374151">29 МБ</text>
+<rect x="602" y="140" width="23.5" height="17" rx="3.5" fill="#64748b"/>
+<text x="631.5" y="153" font-size="10.5" font-weight="600" fill="#111827">179 МиБ</text>
+<rect x="20" y="165" width="940" height="28" rx="4" fill="#f9fafb"/>
+<text x="228" y="183" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-v3 e2e</text>
+<rect x="242" y="170" width="18.3" height="17" rx="3.5" fill="#1d4ed8" fill-opacity="0.72"/>
+<text x="266.3" y="183" font-size="10.5" font-weight="600" fill="#374151">226 МБ</text>
+<rect x="602" y="170" width="53.0" height="17" rx="3.5" fill="#1d4ed8"/>
+<text x="661.0" y="183" font-size="10.5" font-weight="600" fill="#111827">404 МиБ</text>
+<text x="228" y="213" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-Multilingual (CTC)</text>
+<rect x="242" y="200" width="18.2" height="17" rx="3.5" fill="#2563eb" fill-opacity="0.72"/>
+<text x="266.2" y="213" font-size="10.5" font-weight="600" fill="#374151">225 МБ</text>
+<rect x="602" y="200" width="60.3" height="17" rx="3.5" fill="#2563eb"/>
+<text x="668.3" y="213" font-size="10.5" font-weight="600" fill="#111827">459 МиБ</text>
+<rect x="20" y="225" width="940" height="28" rx="4" fill="#f9fafb"/>
+<text x="228" y="243" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-v4 e2e</text>
+<rect x="242" y="230" width="20.4" height="17" rx="3.5" fill="#1d4ed8" fill-opacity="0.72"/>
+<text x="268.4" y="243" font-size="10.5" font-weight="600" fill="#374151">253 МБ</text>
+<rect x="602" y="230" width="65.0" height="17" rx="3.5" fill="#1d4ed8"/>
+<text x="673.0" y="243" font-size="10.5" font-weight="600" fill="#111827">496 МиБ</text>
+<text x="228" y="273" font-size="12" fill="#1f2937" text-anchor="end">Gemma 4 E4B (GPU)*</text>
+<rect x="242" y="260" width="295.6" height="17" rx="3.5" fill="#7c3aed" fill-opacity="0.72"/>
+<text x="531.6" y="273" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="end">3,66 ГБ</text>
+<rect x="602" y="260" width="97.7" height="17" rx="3.5" fill="#7c3aed"/>
+<text x="705.7" y="273" font-size="10.5" font-weight="600" fill="#111827">744 МиБ*</text>
+<rect x="20" y="285" width="940" height="28" rx="4" fill="#f9fafb"/>
+<text x="228" y="303" font-size="12" fill="#1f2937" text-anchor="end">Whisper base</text>
+<rect x="242" y="290" width="13.0" height="17" rx="3.5" fill="#ea580c" fill-opacity="0.72"/>
+<text x="261.0" y="303" font-size="10.5" font-weight="600" fill="#374151">161 МБ</text>
+<rect x="602" y="290" width="100.0" height="17" rx="3.5" fill="#ea580c"/>
+<text x="708.0" y="303" font-size="10.5" font-weight="600" fill="#111827">762 МиБ</text>
+<text x="228" y="333" font-size="12" fill="#1f2937" text-anchor="end">Gemma 4 E2B (GPU)*</text>
+<rect x="242" y="320" width="209.2" height="17" rx="3.5" fill="#7c3aed" fill-opacity="0.72"/>
+<text x="457.2" y="333" font-size="10.5" font-weight="600" fill="#374151">2,59 ГБ</text>
+<rect x="602" y="320" width="112.1" height="17" rx="3.5" fill="#7c3aed"/>
+<text x="720.1" y="333" font-size="10.5" font-weight="600" fill="#111827">854 МиБ*</text>
+<rect x="20" y="345" width="940" height="28" rx="4" fill="#f9fafb"/>
+<text x="228" y="363" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-ML-v2 INT4</text>
+<rect x="242" y="350" width="46.7" height="17" rx="3.5" fill="#2563eb" fill-opacity="0.72"/>
+<text x="294.7" y="363" font-size="10.5" font-weight="600" fill="#374151">578 МБ</text>
+<rect x="602" y="350" width="116.9" height="17" rx="3.5" fill="#2563eb"/>
+<text x="724.9" y="363" font-size="10.5" font-weight="600" fill="#111827">891 МиБ</text>
+<text x="228" y="393" font-size="12" fill="#1f2937" text-anchor="end">Nemotron 3.5 INT4</text>
+<rect x="242" y="380" width="64.1" height="17" rx="3.5" fill="#dc2626" fill-opacity="0.72"/>
+<text x="312.1" y="393" font-size="10.5" font-weight="600" fill="#374151">794 МБ</text>
+<rect x="602" y="380" width="123.8" height="17" rx="3.5" fill="#dc2626"/>
+<text x="731.8" y="393" font-size="10.5" font-weight="600" fill="#111827">943 МиБ</text>
+<rect x="20" y="405" width="940" height="28" rx="4" fill="#f9fafb"/>
+<text x="228" y="423" font-size="12" fill="#1f2937" text-anchor="end">GigaAM-ML-v2 INT8</text>
+<rect x="242" y="410" width="68.4" height="17" rx="3.5" fill="#2563eb" fill-opacity="0.72"/>
+<text x="316.4" y="423" font-size="10.5" font-weight="600" fill="#374151">847 МБ</text>
+<rect x="602" y="410" width="141.0" height="17" rx="3.5" fill="#2563eb"/>
+<text x="749.0" y="423" font-size="10.5" font-weight="600" fill="#111827">1 074 МиБ</text>
+<text x="228" y="453" font-size="12" fill="#1f2937" text-anchor="end">Whisper small</text>
+<rect x="242" y="440" width="30.3" height="17" rx="3.5" fill="#ea580c" fill-opacity="0.72"/>
+<text x="278.3" y="453" font-size="10.5" font-weight="600" fill="#374151">375 МБ</text>
+<rect x="602" y="440" width="167.5" height="17" rx="3.5" fill="#ea580c"/>
+<text x="775.5" y="453" font-size="10.5" font-weight="600" fill="#111827">1 276 МиБ</text>
+<rect x="20" y="465" width="940" height="28" rx="4" fill="#f9fafb"/>
+<text x="228" y="483" font-size="12" fill="#1f2937" text-anchor="end">Whisper large-v3-turbo</text>
+<rect x="242" y="470" width="84.0" height="17" rx="3.5" fill="#ea580c" fill-opacity="0.72"/>
+<text x="332.0" y="483" font-size="10.5" font-weight="600" fill="#374151">1,04 ГБ</text>
+<rect x="602" y="470" width="286.3" height="17" rx="3.5" fill="#ea580c"/>
+<text x="882.3" y="483" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="end">2 181 МиБ</text>
+<text x="28" y="534" font-size="10.5" fill="#6b7280">*TinyASR: 35,3 МБ сжат. / 40,5 МБ расп. с Silero VAD (GPL-3.0). *Gemma 4 (GPU): PSS процесса может не отражать всю память OpenCL-драйвера и ускорителя.</text>
+</svg>

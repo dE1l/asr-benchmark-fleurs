@@ -1,0 +1,3 @@
+INFO: Loaded OpenCL library with dlopen.
+{"header":true,"model":"gemma4-gemma-4-e2b.litertlm-gpu","runtime":"LiteRT-LM 0.18.1 GPU+AudioCPU","threads":4,"session_init_s":15.275694,"pss_init_kib":698181,"prompt":"The audio is in Russian. Transcribe it exactly in Russian. Do not translate. Output only the transcript."}
+{"clip":"ru_ru_1","warmup":false,"audio_sec":11.520000,"decode_sec":5.824368,"pss_kib":857953,"hyp":"Мадагаскар намного больше других и является самобытным континентом в том, что касается дикой природы."}

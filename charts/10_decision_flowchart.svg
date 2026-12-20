@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="1000" height="500" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Какой офлайн-ASR выбрать для Android в конце 2026 года</text>
+<text x="28" y="58" font-size="12.5" fill="#4b5563">Шпаргалка по замерам на HONOR Pad 10 (Snapdragon SM7550, Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU)</text>
+<rect x="330" y="76" width="340" height="42" rx="21" fill="#0f172a"/>
+<text x="500" y="102" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">Что главное для вашего приложения?</text>
+<line x1="500" y1="118" x2="500" y2="140" stroke="#94a3b8" stroke-width="2"/>
+<line x1="178" y1="140" x2="822" y2="140" stroke="#94a3b8" stroke-width="2"/>
+<line x1="178" y1="140" x2="178" y2="158" stroke="#94a3b8" stroke-width="2"/>
+<line x1="500" y1="140" x2="500" y2="158" stroke="#94a3b8" stroke-width="2"/>
+<line x1="822" y1="140" x2="822" y2="158" stroke="#94a3b8" stroke-width="2"/>
+<rect x="30" y="158" width="296" height="138" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<rect x="42" y="158" width="272" height="4" rx="2" fill="#1d4ed8"/>
+<text x="46" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Русский или RU + EN</text>
+<text x="46" y="203" font-size="10.8" fill="#64748b">новый проект, лучший выбор</text>
+<line x1="46" y1="214" x2="310" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="46" y="236" font-size="13.5" font-weight="700" fill="#1d4ed8">→ GigaAM-v4 e2e + zipformer-ru</text>
+<text x="46" y="258" font-size="11.2" font-weight="600" fill="#1f2937">253 + 29 МБ · 3,9% RU / 4,8% EN</text>
+<text x="46" y="278" font-size="10.2" fill="#4b5563">MIT, 20× RT; в редких брендах ошибается</text>
+<rect x="352" y="158" width="296" height="138" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="364" y="158" width="272" height="4" rx="2" fill="#2563eb"/>
+<text x="368" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Только русский (уже в проде)</text>
+<text x="368" y="203" font-size="10.8" fill="#64748b">готовый sherpa-onnx, меньше RAM</text>
+<line x1="368" y1="214" x2="632" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="368" y="236" font-size="13.5" font-weight="700" fill="#2563eb">→ GigaAM-v3 e2e</text>
+<text x="368" y="258" font-size="11.2" font-weight="600" fill="#1f2937">226 МБ · 4,1% WER · 404 МиБ RAM</text>
+<text x="368" y="278" font-size="10.2" fill="#4b5563">F1 пункт. 91,6%; нет смысла срочно мигрировать</text>
+<rect x="674" y="158" width="296" height="138" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+<rect x="686" y="158" width="272" height="4" rx="2" fill="#0284c7"/>
+<text x="690" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Русский + СНГ (kk/ky/uz)</text>
+<text x="690" y="203" font-size="10.8" fill="#64748b">поток со знаками, 21 язык</text>
+<line x1="690" y1="214" x2="954" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="690" y="236" font-size="13.5" font-weight="700" fill="#0284c7">→ GigaAM-ML-v2 INT4</text>
+<text x="690" y="258" font-size="11.2" font-weight="600" fill="#1f2937">578 МБ · 7,4% (11 яз.) · 160 мс</text>
+<text x="690" y="278" font-size="10.2" fill="#4b5563">Экономит ~224 МиБ vs INT8; следить за цифрами</text>
+<rect x="30" y="318" width="296" height="138" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<rect x="42" y="318" width="272" height="4" rx="2" fill="#059669"/>
+<text x="46" y="346" font-size="13.5" font-weight="700" fill="#0f172a">GPL-3.0, минимум веса</text>
+<text x="46" y="363" font-size="10.8" fill="#64748b">мало RAM и слабый CPU</text>
+<line x1="46" y1="374" x2="310" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="46" y="396" font-size="13.5" font-weight="700" fill="#059669">→ TinyASR (движок Telegram)</text>
+<text x="46" y="418" font-size="11.2" font-weight="600" fill="#1f2937">35 МБ* · 52 МиБ RAM · 44× RT</text>
+<text x="46" y="438" font-size="10.2" fill="#4b5563">Задавать язык явно; в live ждёт паузу (5,7 с)</text>
+<rect x="352" y="318" width="296" height="138" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+<rect x="364" y="318" width="272" height="4" rx="2" fill="#7c3aed"/>
+<text x="368" y="346" font-size="13.5" font-weight="700" fill="#0f172a">Уже есть LLM (20+ языков)</text>
+<text x="368" y="363" font-size="10.8" fill="#64748b">или критичны IT-термины</text>
+<line x1="368" y1="374" x2="632" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="368" y="396" font-size="13.5" font-weight="700" fill="#7c3aed">→ Gemma 4 E4B (LiteRT GPU)</text>
+<text x="368" y="418" font-size="11.2" font-weight="600" fill="#1f2937">3,66 ГБ · 5,4% RU · F1 92,3%</text>
+<text x="368" y="438" font-size="10.2" fill="#4b5563">Обязательно указывать язык в промпте!</text>
+<rect x="674" y="318" width="296" height="138" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="686" y="318" width="272" height="4" rx="2" fill="#ea580c"/>
+<text x="690" y="346" font-size="13.5" font-weight="700" fill="#0f172a">До ~100 языков без LLM</text>
+<text x="690" y="363" font-size="10.8" fill="#64748b">офлайн и приличная точность</text>
+<line x1="690" y1="374" x2="954" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="690" y="396" font-size="13.5" font-weight="700" fill="#ea580c">→ Whisper large-v3-turbo</text>
+<text x="690" y="418" font-size="11.2" font-weight="600" fill="#1f2937">1,04 ГБ · 4,9% RU · RTF 0,84</text>
+<text x="690" y="438" font-size="10.2" fill="#4b5563">2 181 МиБ PSS; проверять нарезку &gt;30 с</text>
+<text x="28" y="486" font-size="10.5" fill="#6b7280">*TinyASR: ~35,3 МБ сжат. / ~40,5 МБ расп. с Silero VAD (лицензия GPL-3.0-or-later на код и веса). Замеры на чистой начитанной речи FLEURS (ru20: 389 слов).</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="960" height="390" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">GigaAM-Multilingual-v2: переквантизация INT8 → INT4 на HONOR Pad 10</text>
+<text x="28" y="58" font-size="12.5" fill="#4b5563">203 узла энкодера, MatMulNBits блок 32, accuracy_level=4 · контрольный WAV 42,8 с · CPU 4 потока</text>
+<rect x="28" y="72" width="12" height="12" rx="2" fill="#94a3b8"/>
+<text x="46" y="82" font-size="12" fill="#374151">INT8 (847 МБ расп., 720 МБ матрицы)</text>
+<rect x="340" y="72" width="12" height="12" rx="2" fill="#2563eb"/>
+<text x="358" y="82" font-size="12" fill="#374151">INT4 (578 МБ расп., 450 МБ матрицы, −37,5%)</text>
+<rect x="28" y="114" width="292" height="248" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="174.0" y="136" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Холодный старт, сек</text>
+<rect x="55.0" y="196.5" width="24" height="112.5" rx="3" fill="#94a3b8"/>
+<rect x="85.0" y="208.6" width="24" height="100.4" rx="3" fill="#2563eb"/>
+<text x="65.0" y="190.5" font-size="10" fill="#475569" text-anchor="middle">11,0с</text>
+<text x="99.0" y="202.6" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">9,8с</text>
+<text x="82.0" y="325" font-size="11" fill="#374151" text-anchor="middle">Готовность</text>
+<text x="82.0" y="338" font-size="11" fill="#374151" text-anchor="middle">модели</text>
+<rect x="147.0" y="185.0" width="24" height="124.0" rx="3" fill="#94a3b8"/>
+<rect x="177.0" y="199.3" width="24" height="109.7" rx="3" fill="#2563eb"/>
+<text x="157.0" y="179.0" font-size="10" fill="#475569" text-anchor="middle">12,1с</text>
+<text x="191.0" y="193.3" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">10,7с</text>
+<text x="174.0" y="325" font-size="11" fill="#374151" text-anchor="middle">1-е слово</text>
+<text x="174.0" y="338" font-size="11" fill="#374151" text-anchor="middle">в кадре</text>
+<rect x="239.0" y="207.7" width="24" height="101.3" rx="3" fill="#94a3b8"/>
+<rect x="269.0" y="285.5" width="24" height="23.5" rx="3" fill="#2563eb"/>
+<text x="249.0" y="201.7" font-size="10" fill="#475569" text-anchor="middle">9,9с</text>
+<text x="283.0" y="279.5" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">2,3с</text>
+<text x="266.0" y="325" font-size="11" fill="#374151" text-anchor="middle">Итог после</text>
+<text x="266.0" y="338" font-size="11" fill="#374151" text-anchor="middle">Stop</text>
+<text x="266.0" y="182" font-size="12" font-weight="700" fill="#15803d" text-anchor="middle">−4,3×</text>
+<rect x="334" y="114" width="292" height="248" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="480.0" y="136" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Прогретый RTF и P95</text>
+<rect x="361.0" y="193.0" width="24" height="116.0" rx="3" fill="#94a3b8"/>
+<rect x="391.0" y="213.0" width="24" height="96.0" rx="3" fill="#2563eb"/>
+<text x="371.0" y="187.0" font-size="10" fill="#475569" text-anchor="middle">0,97</text>
+<text x="405.0" y="207.0" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">0,81</text>
+<text x="388.0" y="325" font-size="11" fill="#374151" text-anchor="middle">RTF</text>
+<text x="388.0" y="338" font-size="11" fill="#374151" text-anchor="middle">(без пауз)</text>
+<rect x="453.0" y="189.8" width="24" height="119.2" rx="3" fill="#94a3b8"/>
+<rect x="483.0" y="195.2" width="24" height="113.8" rx="3" fill="#2563eb"/>
+<text x="463.0" y="183.8" font-size="10" fill="#475569" text-anchor="middle">1,00с</text>
+<text x="497.0" y="189.2" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">0,96с</text>
+<text x="480.0" y="325" font-size="11" fill="#374151" text-anchor="middle">P95 слова,</text>
+<text x="480.0" y="338" font-size="11" fill="#374151" text-anchor="middle">сек</text>
+<rect x="545.0" y="254.0" width="24" height="55.0" rx="3" fill="#94a3b8"/>
+<rect x="575.0" y="258.0" width="24" height="51.0" rx="3" fill="#2563eb"/>
+<text x="555.0" y="248.0" font-size="10" fill="#475569" text-anchor="middle">0,46с</text>
+<text x="589.0" y="252.0" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">0,43с</text>
+<text x="572.0" y="325" font-size="11" fill="#374151" text-anchor="middle">Итог Stop,</text>
+<text x="572.0" y="338" font-size="11" fill="#374151" text-anchor="middle">сек</text>
+<rect x="640" y="114" width="292" height="248" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+<text x="786.0" y="136" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Пиковый PSS, МиБ</text>
+<rect x="690.0" y="188.5" width="24" height="120.5" rx="3" fill="#94a3b8"/>
+<rect x="720.0" y="211.3" width="24" height="97.7" rx="3" fill="#2563eb"/>
+<text x="700.0" y="182.5" font-size="10" fill="#475569" text-anchor="middle">1180</text>
+<text x="734.0" y="205.3" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">956</text>
+<text x="717.0" y="325" font-size="11" fill="#374151" text-anchor="middle">Холодный</text>
+<text x="717.0" y="338" font-size="11" fill="#374151" text-anchor="middle">старт</text>
+<rect x="828.0" y="187.5" width="24" height="121.5" rx="3" fill="#94a3b8"/>
+<rect x="858.0" y="210.4" width="24" height="98.6" rx="3" fill="#2563eb"/>
+<text x="838.0" y="181.5" font-size="10" fill="#475569" text-anchor="middle">1189</text>
+<text x="872.0" y="204.4" font-size="10" font-weight="700" fill="#1d4ed8" text-anchor="middle">965</text>
+<text x="855.0" y="325" font-size="11" fill="#374151" text-anchor="middle">Прогретый</text>
+<text x="855.0" y="338" font-size="11" fill="#374151" text-anchor="middle">старт</text>
+<text x="28" y="380" font-size="10.5" fill="#9ca3af">Источник: metrics-int8-1.json и metrics-int4-1.json (2026-12-18). Очередь после Stop: 9,84 с (INT8) vs 2,20 с (INT4); один запуск на режим.</text>
+</svg>

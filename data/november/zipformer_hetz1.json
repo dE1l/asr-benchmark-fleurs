@@ -1,0 +1,356 @@
+{
+ "ru-vosk-small (app)": {
+  "model": "sherpa-onnx-streaming-zipformer-small-ru-vosk-int8-2025-08-16",
+  "mb": 28.6,
+  "clips": {
+   "ru_ru_0": {
+    "hyp": "в древнем китае использовали уникальный способ обозначения периодов времени каждый этап китая или каждая семья находившаяся у власти были особой династией",
+    "sec": 0.87
+   },
+   "ru_ru_1": {
+    "hyp": "мадагаскар намного больше других и является самобытным континентом в том что касается дикой природы",
+    "sec": 0.44
+   },
+   "ru_ru_2": {
+    "hyp": "во всех научных вопросах включая психологию были приняты взгляды аристотеля",
+    "sec": 0.32
+   },
+   "ru_ru_3": {
+    "hyp": "в различных местах рима были установлены большие телевизионные экраны с помощью которых люди могли наблюдать за церемонией",
+    "sec": 0.41
+   },
+   "ru_ru_4": {
+    "hyp": "причиной дебатов стали разногласия относительно затрат на оказание материальной поддержки и восстановления зданий после урагана катрина который некоторые фискальные консерваторы в шутку назвали новарлеанской сделкой буша",
+    "sec": 0.89
+   }
+  }
+ },
+ "multi-8": {
+  "model": "sherpa-onnx-streaming-zipformer-ar_en_id_ja_ru_th_vi_zh-2025-02-10",
+  "mb": 338.7,
+  "clips": {
+   "en_us_0": {
+    "hyp": "HOWEVER DUE TO THE WEST COULD LAG BEHIND BY TWENTY FIVE TO THIRTY YEARS",
+    "sec": 1.9
+   },
+   "en_us_1": {
+    "hyp": "ồi eo giữa BEGIN WITH A CAPITAL LETTER EVEN IN THE MIDDLE OF A SENTENCE",
+    "sec": 1.5
+   },
+   "en_us_2": {
+    "hyp": "NORMANIC AND FASCINATING TOWN OF CENTRA AND WHICH WAS MADE FAMOUS TO FOREIGNERS AFTER A GLOWING ACCOUNT OF ITS SPLENDIOUS RECORDED BY LORD BYRON",
+    "sec": 2.18
+   },
+   "en_us_3": {
+    "hyp": "CABBAGE CHANGES COLOR DEPENDING ON HOW AESTHETIC BASIC ALKALINE THE CHEMICAL IS",
+    "sec": 1.09
+   },
+   "en_us_4": {
+    "hyp": "MANY PEOPLE DON'T THINK ABOUT THEM AS DINOSAURS BECAUSE THEY HAVE FEATHERS AND CAN FLY",
+    "sec": 0.89
+   },
+   "cmn_hans_cn_0": {
+    "hyp": "这并不是告别这是一个篇章的结束也是新篇章的开始",
+    "sec": 2.0
+   },
+   "cmn_hans_cn_1": {
+    "hyp": "cải trá等元素属于金属银河金等元素当然也是金属",
+    "sec": 1.4
+   },
+   "cmn_hans_cn_2": {
+    "hyp": "脚下垂直进空十五米盖项目于二零一一年八月完工但直到二零一七年三月才开始通车",
+    "sec": 2.39
+   },
+   "cmn_hans_cn_3": {
+    "hyp": "适当使用博客可以使学生变得更善于分析和进行思辨通过积极回忆网络材料学生们可以在他人的文章的上下文语记中找到自己的立场并能够针对特定问题提出自己的观点O二零零二",
+    "sec": 3.18
+   },
+   "cmn_hans_cn_4": {
+    "hyp": "科学家们可以得出结论暗物质对其他暗物质的影响方式与浦东物质相同",
+    "sec": 2.32
+   },
+   "ar_eg_0": {
+    "hyp": "تشكلت في المحيط الأطلسي اليوم 10 عاصفة مسماة لموسم الأعاصير الأطلسية العاصفة شبه الاستوائية جاري",
+    "sec": 1.53
+   },
+   "ar_eg_1": {
+    "hyp": "تغادر الحافلات المحطة الداخلية بين المناطق عبر النهر في خلال اليوم على الرغم من أن معظمها وخاصة المتجه منها إلى الشرقارا بومثانغ تغادر بين 66 و37",
+    "sec": 2.82
+   },
+   "ar_eg_2": {
+    "hyp": "يتم دعم التعلم التفاعلي في البرنامج داخليًا ويهدف إلى طرح الأسئلة والتحفيز وشرح الإجراءات التي قد يكون من الصعب على الطالب التعامل معها بمفرده",
+    "sec": 2.7
+   },
+   "ar_eg_3": {
+    "hyp": "那不ناوله من النباتات كذلك بدون النباتات لا يمكن للحيوانات البقاء",
+    "sec": 1.95
+   },
+   "ar_eg_4": {
+    "hyp": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+    "sec": 1.41
+   },
+   "ru_ru_0": {
+    "hyp": "В ДРЕВНЕМ КИТАЕ ИСПОЛЬЗОВАЛИ УНИКАЛЬНЫЙ СПОСОБ ОБОЗНАЧЕНИЯ ПЕРЕДОВ ВРЕМЕНИ КАЖДЫЙ ЭТАП КИТАЯ ИЛИ ЖДАЯ СЕМЬЯ НАХОДИВШАЯСЯ У ВЛАСТИ БЫЛИ ОСОБОЙ ДИНАСТИЕЙ",
+    "sec": 3.09
+   },
+   "ru_ru_1": {
+    "hyp": "DAГАСКАР НАМНОГО БОЛЬШЕ ДРУГИХ И ЯВЛЯЕТСЯ САМОБЫТНЫМ КОНТИНЕНТОМ В ТОМ ЧТО КАСАЕТСЯ ДИКОЙ ПРИРОДЫ",
+    "sec": 1.9
+   },
+   "ru_ru_2": {
+    "hyp": "ВО ВСЕХ НАУЧНЫХ ВОПРОСАХ ВКЛЮЧАЯ ПСИХОЛОГИЮ БЫЛИ ПРИНЯТЫ ВЗГЛЯДЫ АРИСТОТЕЛЯ",
+    "sec": 1.85
+   },
+   "ru_ru_3": {
+    "hyp": "РАЗЛИЧНЫХ МЕСТАХ РИМА БЫЛИ УСТАНОВЛЕНЫ БОЛЬШИЕ ТЕЛЕВИЗИОННЫЕ ЭКРАНЫ С ПОМОЩЬЮ КОТОРЫХ ЛЮДИ МОГЛИ НАБЛЮДАТЬ ЗА ЦЕРЕМОНИЕЙ",
+    "sec": 1.51
+   },
+   "ru_ru_4": {
+    "hyp": "ПРИЧИНОЙ ДЕБАТОВ СТАЛИ РАЗНОГЛАСИЯ ОТНОСИТЕЛЬНО ЗАТРАТ НА ОКАЗАНИЕ МАТЕРИАЛЬНОЙ ПОДДЕРЖКИ И ВОССТАНОВЛЕНИЯ ЗДАНИЙ ПОСЛЕ УРАГАНА КАТРИНА КОТОРЫЙ НЕКОТОРЫЕ ФИСКАЛЬНЫЕ КОНСЕРВАТОРЫ В ШУТКУ НАЗВАЛИ НОВООРЛЕАНСКОЙ СДЕЛКОЙ БУША",
+    "sec": 4.12
+   },
+   "id_id_0": {
+    "hyp": "TIM VIRTUAL MEMILIKI STANDAR KEUNGGULAN YANG SAMA DENGAN TIM KONVENSIONAL TETAPI ADA SEDIKIT PERBEDAAN",
+    "sec": 1.63
+   },
+   "id_id_1": {
+    "hyp": "SEGERA SETELAH PERMUSUHAN PECAH LITANIA MEMULAI BLOKADE LAUT CIRMAN",
+    "sec": 1.3
+   },
+   "id_id_2": {
+    "hyp": "OK SEMUA NOMINA DI SAMPING KATASI UNTUK ANDA SELALU DIMULAI DENGAN KAPITAL BAHKAN DI TENGAH KALIMAT",
+    "sec": 1.68
+   },
+   "id_id_3": {
+    "hyp": "INI SEPERTINYA MASUK AKAL KARENA BUMI TIDAK TERASA SEPERTI BERGERAK BUKAN BEGITU",
+    "sec": 1.67
+   },
+   "id_id_4": {
+    "hyp": "NAH DI SISI LAIN KONDISI YANG DINGIN DAN BERSALJU TERGOLONG NORMAL DI BANYAK NEGARA DAN LALU LINTAS TERUS BERLANJUT TANPA GANGGUAN SEPANJANG TAHUN",
+    "sec": 2.21
+   },
+   "ja_jp_0": {
+    "hyp": "インターネットで敵対的環境コースについて検索すると恐らく現地企業の住所が出てくるでしょう",
+    "sec": 1.84
+   },
+   "ja_jp_1": {
+    "hyp": "嗯また北側に行くなら世界的に有名なマリア像の聖地であるファティマの西部の聖域ジンジャーを訪れましょう",
+    "sec": 2.27
+   },
+   "ja_jp_2": {
+    "hyp": "バルセアイデアの交流後はカタルーニャごとスペイン語です約半数がカタルーネが試み大多数がカタルミネ合を理解しほぼ全員がスペインを知っています",
+    "sec": 2.15
+   },
+   "ja_jp_3": {
+    "hyp": "その長いアゴには七十本以上の数多い葉が並び公外には別のし裂がありつまりここを通ったらネギちゃんはないということになります",
+    "sec": 2.65
+   },
+   "ja_jp_4": {
+    "hyp": "AGAซื้อก็",
+    "sec": 1.79
+   },
+   "vi_vn_0": {
+    "hyp": "văn hóa và bộ lạc cổ xưa đã bắt đầu giữ những con vật này để dễ lấy sữa tóc thịt và da",
+    "sec": 2.19
+   },
+   "vi_vn_1": {
+    "hyp": "妈 giúp đội tuyển kết thúc chuỗi thua năm chặng liền",
+    "sec": 1.25
+   },
+   "vi_vn_2": {
+    "hyp": "何かも tấn công mọi thứ trong nước ngay cả khủng long khổng lồ như tivet cũng không phải là đối thủ với nó",
+    "sec": 2.03
+   },
+   "vi_vn_3": {
+    "hyp": "嗯 việc mọi người tới được nơi tổ chức lễ tang tại quảng trường thánh petơ là không thể",
+    "sec": 1.92
+   },
+   "vi_vn_4": {
+    "hyp": "châu âu là lục địa tương đối nhỏ nhưng có nhiều quốc gia độc lập thông thường việc đi qua nhiều quốc gia đồng nghĩa với việc phải sinh thị thực và xét hộ chiếu nhiều lần",
+    "sec": 2.74
+   }
+  }
+ },
+ "en-kroko": {
+  "model": "sherpa-onnx-streaming-zipformer-en-kroko-2025-08-06",
+  "mb": 71.0,
+  "clips": {
+   "en_us_0": {
+    "hyp": "However, due to the slow communication channels, styles in the West could lag behind by twenty five to thirty years.",
+    "sec": 0.58
+   },
+   "en_us_1": {
+    "hyp": "All nouns alongside the world say for you always begin with a capital letter, even in the middle of a sentence",
+    "sec": 0.66
+   },
+   "en_us_2": {
+    "hyp": "Reach is a romantic and fascinating town of Cintra and which was made famous to foreigners after a glowing account of its splendors recorded by Lord Byron.",
+    "sec": 0.57
+   },
+   "en_us_3": {
+    "hyp": "The cabbage juice change its color depending on how acidic, basic alkaline the chemical",
+    "sec": 0.23
+   },
+   "en_us_4": {
+    "hyp": "as dinosaurs because they have feathers and can f",
+    "sec": 0.2
+   }
+  }
+ },
+ "de-kroko": {
+  "model": "sherpa-onnx-streaming-zipformer-de-kroko-2025-08-06",
+  "mb": 71.0,
+  "clips": {
+   "de_de_0": {
+    "hyp": "Für die besten Aussichten auf Hongkong sollten sie die Insel verlassen und zum gegenüberliegenden Ufer von Kovlohn fahren.",
+    "sec": 0.82
+   },
+   "de_de_1": {
+    "hyp": "Er griff auch alles an, was ins Wasser kam. Selbst ein großer Dinosaurier wie der T-Rex war ihm nicht gewachsen.",
+    "sec": 0.73
+   },
+   "de_de_2": {
+    "hyp": "Wenn Sie den Film das Vermächtnis der Tempelritter gesehen haben, denken Sie vielleicht, dass auf der Rückseite der Unabhängigkeitserklärung eine Schatzkarte gezeichnet wurde",
+    "sec": 0.75
+   },
+   "de_de_3": {
+    "hyp": "Es leben noch viele Männer und Frauen, die ihre Zeit hier überlebt haben und viele weitere mit Angehörigen, die dort ermordet wurden oder sich zu Tode arbeiteten, Juden und Nichtjuden gleichermaßen",
+    "sec": 0.54
+   },
+   "de_de_4": {
+    "hyp": "Die Höhle befindet sich auf der Spitze eines der Berge nördlich von Mekka und ist zum Rest der Welt völlig isoliert.",
+    "sec": 0.64
+   }
+  }
+ },
+ "es-kroko": {
+  "model": "sherpa-onnx-streaming-zipformer-es-kroko-2025-08-06",
+  "mb": 155.8,
+  "clips": {
+   "es_419_0": {
+    "hyp": "Se recomienda enfáticamente a los viajeros que se informen sobre cualquier riesgo del clima extremo en el área que visitan, dado que ello puede afectar sus planes de viaje.",
+    "sec": 0.84
+   },
+   "es_419_1": {
+    "hyp": "El uso adecuado de los blogs puede empoderar a los alumnos para que sean más analíticos y críticos a través de la respuesta activa a los contenidos de internet, pueden definir sus posturas en el contexto de los escritos de otros, además de establecer sus perspectivas sobre temas específicos horabec dos mil dos",
+    "sec": 1.43
+   },
+   "es_419_2": {
+    "hyp": "Fue tanta la cantidad de gente que se concentró que no todos pudieron acceder al funeral en la plaza de San Pedro",
+    "sec": 0.9
+   },
+   "es_419_3": {
+    "hyp": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, ¿cierto?",
+    "sec": 0.74
+   },
+   "es_419_4": {
+    "hyp": "Carpaneo participó en dos carreras individuales del campeonato aparte de la competencia del miércoles.",
+    "sec": 0.7
+   }
+  }
+ },
+ "fr-kroko": {
+  "model": "sherpa-onnx-streaming-zipformer-fr-kroko-2025-08-06",
+  "mb": 71.0,
+  "clips": {
+   "fr_fr_0": {
+    "hyp": "L’accident a eu lieu en terrain montagneux et il semblerait que cela ait été causé par un incendie malveillant.",
+    "sec": 0.55
+   },
+   "fr_fr_1": {
+    "hyp": "Nous sommes d’accord avec la déclaration de Luzoc comité olympique des États-Unis selon laquelle les intérêts de nos athlètes et de nos clubs ainsi que de leur sport pourraient être au mieux servis. Cela peut être fait en allant de l’avant et en procédant plutôt à des changements significatifs au sein de notre organisation qu’à la révocation d’accréditation.",
+    "sec": 1.26
+   },
+   "fr_fr_2": {
+    "hyp": "Il a ajouté qu’on ne devrait cependant pas leur demander d’assumer des obligations qui dépassent leur stade de développement de responsabilité et leur capacité",
+    "sec": 0.29
+   },
+   "fr_fr_3": {
+    "hyp": "Justement du ting ne ressemble pas au rugissement en plus du lion, mais plutôt à une phrase dont les mots seraient décrits et des grondements.",
+    "sec": 0.42
+   },
+   "fr_fr_4": {
+    "hyp": "Le même mois, un autre avion de ligne a fait une sortie de piste à Machad et heurté un mur tuant ainsi",
+    "sec": 0.32
+   }
+  }
+ },
+ "zh-int8": {
+  "model": "sherpa-onnx-streaming-zipformer-zh-int8-2025-06-30",
+  "mb": 167.3,
+  "clips": {
+   "cmn_hans_cn_0": {
+    "hyp": "这并不是告别这是一个篇章的结束也是新篇章的开始",
+    "sec": 1.72
+   },
+   "cmn_hans_cn_1": {
+    "hyp": "盖甲等元素属于金属银合金等元素当然也是金属",
+    "sec": 1.36
+   },
+   "cmn_hans_cn_2": {
+    "hyp": "桥下储净空十五米该项目于二零一一年八月完工但直到二零一七年三月才开始通车",
+    "sec": 2.31
+   },
+   "cmn_hans_cn_3": {
+    "hyp": "适当使用博客可以使学生变得更善于分析和进行思辨通过积极回语网络材料学生们可以在他人的文章的上下文语音中找到自己的立场并能够针对特定问题提出自己的观点沃尔克二零零二",
+    "sec": 2.54
+   },
+   "cmn_hans_cn_4": {
+    "hyp": "科学家们可以得出结论暗物质对其他暗物质的影响方式与普通物质相同",
+    "sec": 2.24
+   }
+  }
+ },
+ "ko-mobile": {
+  "model": "sherpa-onnx-streaming-zipformer-korean-2024-06-16-mobile",
+  "mb": 125.4,
+  "clips": {
+   "ko_kr_0": {
+    "hyp": "다리미수직간격은 15미터이면공사는 2011년, 8월에마무리되었으며해당다리에통행금지는 20년, 3월까지다.",
+    "sec": 1.26
+   },
+   "ko_kr_1": {
+    "hyp": "대일포트로가이센트에서먼저어드벤트지를얻었지만 6 대 6이된후다시타입브레이크가필요했다.",
+    "sec": 1.39
+   },
+   "ko_kr_2": {
+    "hyp": "염소사육은대략 1만년전에일하는자그로서산맥에서시작한것으로보입니다.",
+    "sec": 0.91
+   },
+   "ko_kr_3": {
+    "hyp": "건널경우에는빙판에통과하면서",
+    "sec": 0.91
+   },
+   "ko_kr_4": {
+    "hyp": "홍콩이스카이라인을이루는빌딩은비트리아한국에수면에선명이미치는모습때문에반짝이는막대그래프에비유든다.",
+    "sec": 1.37
+   }
+  }
+ },
+ "bn-vosk": {
+  "model": "sherpa-onnx-streaming-zipformer-bn-vosk-2026-02-09",
+  "mb": 94.1,
+  "clips": {
+   "bn_in_0": {
+    "hyp": "জার্মানির অনেক বেক করা খাবারগুলিতে বাদাম হ্যাজন এবং অন্যান্য বাদামের উপাদান পাওয়া যায় পছন্দের কেকগুলি প্রায়শই একটি কাঠ ভেড়া কফির সাথে ভালো বানায়",
+    "sec": 0.97
+   },
+   "bn_in_1": {
+    "hyp": "একজন শুধুমাত্র আশ্চর্য হতে পারে এই ভেবে যে যখন নতুন কিছু আসে তখন কি বোর্ড কি রকম হবে",
+    "sec": 0.57
+   },
+   "bn_in_2": {
+    "hyp": "হাইথিয়ান ইনস্টিটিউট ফর জাস্টিস অ্যান্ড ডেমোক্রেসি এর স্বতন্ত্র সমীক্ষাতে উল্লেখ করা হয়েছে যে নেপালি জাতিসংঘের শান্তিরক্ষা বাহিনী অজান্তেই হাইতিতে এই রোগটি নিয়ে এসেছিল",
+    "sec": 0.87
+   },
+   "bn_in_3": {
+    "hyp": "ত্রুটি পয়েন্টের মাঝে দুজন ড্রাইভার এবং তাদের যানের মধ্যে যে চলন ও কথাবার্তা চলে সেই বিদ্যাকেই ট্রাফিক ফ্লো বলে",
+    "sec": 0.64
+   },
+   "bn_in_4": {
+    "hyp": "পুলিশ সুপার চন্দ্রশেকর সহসকি জানিয়েছিলেন অভিযুক্তরা মুখ ঢাকা অবস্থায় আদালতে হাজির হয়েছিল",
+    "sec": 0.68
+   }
+  }
+ }
+}

@@ -1,0 +1,796 @@
+{
+  "meta": {
+    "repo": "https://github.com/dkaraush/tinyasr",
+    "hf_models": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "git_commit": "27a9038d667b49350b529dfcadb45c210f98be75",
+    "tinyasr_version": 9,
+    "rustc_version": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cpu": "AMD EPYC-Rome, 4 cores, AVX2",
+    "threads": 4,
+    "beam": 4,
+    "vad_gz_bytes": 1936861,
+    "vad_raw_bytes": 2204103,
+    "models": {
+      "en-ru-uk": {
+        "gz_bytes": 33400935,
+        "raw_bytes": 38257705,
+        "langs": [
+          "en",
+          "ru",
+          "uk"
+        ],
+        "load_sec": 0.223587
+      },
+      "en-es-it-pt": {
+        "gz_bytes": 32201841,
+        "raw_bytes": 36923569,
+        "langs": [
+          "en",
+          "es",
+          "it",
+          "pt"
+        ],
+        "load_sec": 0.227823
+      },
+      "fr-de": {
+        "gz_bytes": 32274593,
+        "raw_bytes": 37013290,
+        "langs": [
+          "fr",
+          "de"
+        ],
+        "load_sec": 0.216603
+      },
+      "kk-ky": {
+        "gz_bytes": 37766858,
+        "raw_bytes": 42249763,
+        "langs": [
+          "kk",
+          "ky"
+        ],
+        "load_sec": 0.223359
+      },
+      "uz": {
+        "gz_bytes": 34192838,
+        "raw_bytes": 39151265,
+        "langs": [
+          "en",
+          "uz-Latn",
+          "uz-Latin-Russian",
+          "uz-Cyrl"
+        ],
+        "load_sec": 0.233216
+      },
+      "pl-cs-sk": {
+        "gz_bytes": 31813763,
+        "raw_bytes": 39697123,
+        "langs": [
+          "pl",
+          "cs",
+          "sk"
+        ],
+        "load_sec": 0.231154
+      }
+    }
+  },
+  "ru20_file": {
+    "ru_ru_0": {
+      "hyp": "В Древнем Китае использовали уникальный способ обозначения периодов времени. Каждый этап Китая или каждая семья, находившаяся у власти, были особой династией.",
+      "sec": 0.352102,
+      "audio_sec": 16.92
+    },
+    "ru_ru_1": {
+      "hyp": "Мадагаскар намного больше других и является самобытным континентом в том, что касается дикой природы.",
+      "sec": 0.168826,
+      "audio_sec": 11.52
+    },
+    "ru_ru_2": {
+      "hyp": "Во всех научных вопросах, включая психологию, были приняты взгляды Аристотеля.",
+      "sec": 0.146961,
+      "audio_sec": 8.64
+    },
+    "ru_ru_3": {
+      "hyp": "В различных местах Рима были установлены большие телевизионные экраны, с помощью которых люди могли наблюдать за церемонией.",
+      "sec": 0.157497,
+      "audio_sec": 7.92
+    },
+    "ru_ru_4": {
+      "hyp": "Причиной дебатов стали разногласия относительно затрат на оказание материальной поддержки и восстановления зданий после урагана «Катрина». Которые некоторые фискальные консерваторы в шутку назвали новоарлианской сделкой Буша.",
+      "sec": 0.355644,
+      "audio_sec": 19.44
+    },
+    "ru_ru_5": {
+      "hyp": "В 1990 году он был добавлен в список всемирного наследия, находящегося под угрозой из опасности со стороны песков пустыни.",
+      "sec": 0.205684,
+      "audio_sec": 10.44
+    },
+    "ru_ru_6": {
+      "hyp": "Согласно ядерному управлению Японией, на заводе были обнаружены радиоактивные цезии и ют.",
+      "sec": 0.139606,
+      "audio_sec": 7.2
+    },
+    "ru_ru_7": {
+      "hyp": "Надлежащее использование блогов может дать учащимся возможность стать более аналитичными и критичными. Путём активного отклика на интернет-материалы учащиеся могут определять свою позицию в контексте чужих работ, а также излагав свои собственные взгляды на конкретные вопросы. Аравик 2002.",
+      "sec": 0.977907,
+      "audio_sec": 27.0
+    },
+    "ru_ru_8": {
+      "hyp": "Только мутации в клетках зародышевой линии могут передаваться далее детям, в то время как мутации где-то ещё могут привести к гибели клеток или раку.",
+      "sec": 0.19151,
+      "audio_sec": 11.52
+    },
+    "ru_ru_9": {
+      "hyp": "Не оскверняйте это место, нанося или выцарапывая граффити на объекты вокруг.",
+      "sec": 0.110255,
+      "audio_sec": 5.94
+    },
+    "ru_ru_10": {
+      "hyp": "Когда все доступные ресурсы эффективно используются во всех функциональных подразделениях организаций, то могут появиться креативность и изобретательность.",
+      "sec": 0.209584,
+      "audio_sec": 15.12
+    },
+    "ru_ru_11": {
+      "hyp": "Серия Asus и PC, ранее представленная во всём мире с ориентацией на такие факторы, как экономия средств и функциональность, стала горячей темой во время месяца информационных технологий в Тайбэй в 2007 году.",
+      "sec": 0.298273,
+      "audio_sec": 16.32
+    },
+    "ru_ru_12": {
+      "hyp": "Переносчиками являются свиньи. Под которых через комаров болезнь затем передаётся человеку.",
+      "sec": 0.162672,
+      "audio_sec": 7.92
+    },
+    "ru_ru_13": {
+      "hyp": "Также может быть выгодно купить вилл-карт. Которая позволяет посещать национальный парк ЮАР, либо выброшно, либо все.",
+      "sec": 0.186844,
+      "audio_sec": 9.18
+    },
+    "ru_ru_14": {
+      "hyp": "Только мутации в клетках зародышевой линии могут передаваться далее детям, в то время как мутации где-то ещё могут привести к гибели клеток или раку.",
+      "sec": 0.220683,
+      "audio_sec": 11.28
+    },
+    "ru_ru_15": {
+      "hyp": "Энергия кундалини, энергия просветления. В кундалине йоги пробуждаются через позы йоги, дыхательные упражнения, мантры и визуализации.",
+      "sec": 0.2508,
+      "audio_sec": 11.82
+    },
+    "ru_ru_16": {
+      "hyp": "Султан Марокко перестроил город под названием Эддар Эльбейда, а испанские торговцы, создавшие тут торговые базы, назвали его «Касабланка».",
+      "sec": 0.228542,
+      "audio_sec": 11.76
+    },
+    "ru_ru_17": {
+      "hyp": "Так же, как Луна притягивает землю, при этом вызывая приливы, так им личный путь воздействует на галактику в Стрельце.",
+      "sec": 0.172747,
+      "audio_sec": 8.28
+    },
+    "ru_ru_18": {
+      "hyp": "В частности, утверждается, что можно определить, лжёт ли человек при помощи правильной интерпретации его микровыражений.",
+      "sec": 0.162279,
+      "audio_sec": 8.34
+    },
+    "ru_ru_19": {
+      "hyp": "53-летний Коома начал свою деятельность на посту губернатора. В начале этого года и подписал законопроект о легализации однополых браков в прошлом месяце.",
+      "sec": 0.258411,
+      "audio_sec": 11.64
+    }
+  },
+  "ru20_live": {
+    "ru_ru_0": {
+      "hyp": "В Древнем Китае использовали уникальный способ обозначения периодов времени. Каждый этап Китая или каждая семья, находившаяся у власти, были особой династией.",
+      "sec": 5.398172,
+      "audio_sec": 16.92
+    },
+    "ru_ru_1": {
+      "hyp": "Мадагаскар намного больше других и является самобытным континентом в том, что касается дикой природы.",
+      "sec": 3.621006,
+      "audio_sec": 11.52
+    },
+    "ru_ru_2": {
+      "hyp": "Во всех научных вопросах, включая психологию, были приняты взгляды Аристотеля.",
+      "sec": 2.66204,
+      "audio_sec": 8.64
+    },
+    "ru_ru_3": {
+      "hyp": "В различных местах Рима были установлены большие телевизионные экраны, с помощью которых люди могли наблюдать за церемонией.",
+      "sec": 3.065779,
+      "audio_sec": 7.92
+    },
+    "ru_ru_4": {
+      "hyp": "Причиной дебатов стали разногласия относительно затрат на оказание материальной поддержки и восстановления зданий после урагана Катрина. Которые некоторые фискальные консерваторы в шутку назвали новоарлианской сделкой Буша.",
+      "sec": 7.454508,
+      "audio_sec": 19.44
+    },
+    "ru_ru_5": {
+      "hyp": "В 1990 году он был добавлен в список всемирного наследия, находящегося под угрозой из опасности со стороны песков пустыни.",
+      "sec": 4.138207,
+      "audio_sec": 10.44
+    },
+    "ru_ru_6": {
+      "hyp": "Согласно ядерному управлению Японией, на заводе были обнаружены радиоактивные цели и ют.",
+      "sec": 2.375615,
+      "audio_sec": 7.2
+    },
+    "ru_ru_7": {
+      "hyp": "Надлежащее использование блогов может дать учащимся возможность стать более аналитичными и критичными. Путём активного отклика на интернет-материалы учащиеся могут определять свою позицию в контексте чужих работ, а также излагать свои собственные взгляды на конкретные вопросы. Аравик 2002.",
+      "sec": 12.452888,
+      "audio_sec": 27.0
+    },
+    "ru_ru_8": {
+      "hyp": "Только мутации в клетках зародышевой линии могут передаваться далее детям, в то время как мутации где-то ещё могут привести к гибели клеток или раку.",
+      "sec": 4.322015,
+      "audio_sec": 11.52
+    },
+    "ru_ru_9": {
+      "hyp": "Не оскверняйте это место, нанося или выцарапывая граффити на объекты вокруг.",
+      "sec": 1.953721,
+      "audio_sec": 5.94
+    },
+    "ru_ru_10": {
+      "hyp": "Когда все доступные ресурсы эффективно используются во всех функциональных подразделениях организаций, то могут появиться креативность и изобретательность.",
+      "sec": 5.021994,
+      "audio_sec": 15.12
+    },
+    "ru_ru_11": {
+      "hyp": "Серия Asus и PC, ранее представленная во всём мире с ориентацией на такие факторы, как экономия средств и функциональность, стала горячей темой во время месяца информационных технологий в Тайбэй в 2007 году.",
+      "sec": 7.701268,
+      "audio_sec": 16.32
+    },
+    "ru_ru_12": {
+      "hyp": "Переносчиками являются свиньи. От которых через комаров болезнь затем передаётся человеку.",
+      "sec": 1.995032,
+      "audio_sec": 7.92
+    },
+    "ru_ru_13": {
+      "hyp": "Также может быть выгодно купить вилкард. Которая позволяет посещать национальные парки ЮАР, либо выброшно, либо все.",
+      "sec": 2.716605,
+      "audio_sec": 9.18
+    },
+    "ru_ru_14": {
+      "hyp": "Только мутации в клетках зародышевой линии могут передаваться далее детям, в то время как мутации где-то ещё могут привести к гибели клеток или раку.",
+      "sec": 4.555434,
+      "audio_sec": 11.28
+    },
+    "ru_ru_15": {
+      "hyp": "Энергия кундалини, энергия просветления. В кундалине йоги пробуждаются через позы йоги, дыхательные упражнения, мантры и визуализации.",
+      "sec": 3.968195,
+      "audio_sec": 11.82
+    },
+    "ru_ru_16": {
+      "hyp": "Султан Марокко перестроил город под названием Эддар Эльбейда, а испанские торговцы, создавшие тут торговые базы, назвали его «Касабланка».",
+      "sec": 4.81519,
+      "audio_sec": 11.76
+    },
+    "ru_ru_17": {
+      "hyp": "Так же, как Луна притягивает землю, при этом вызывая приливы, так им личный путь воздействует на галактику в Стрельце.",
+      "sec": 3.160215,
+      "audio_sec": 8.28
+    },
+    "ru_ru_18": {
+      "hyp": "В частности, утверждается, что можно определить, лжёт ли человек при помощи правильной интерпретации его микровыражений.",
+      "sec": 3.152708,
+      "audio_sec": 8.34
+    },
+    "ru_ru_19": {
+      "hyp": "53-летний Коома начал свою деятельность на посту губернатора. В начале этого года и подписал законопроект о легализации однополых браков в прошлом месяце.",
+      "sec": 3.541825,
+      "audio_sec": 11.64
+    }
+  },
+  "ru20_auto": {
+    "ru_ru_0": {
+      "hyp": "В Древньому Китаї використовували унікальний спосіб обозначення періодів. Каждый этап Китая или каждая семья, находившаяся у власти, были особой династией.",
+      "sec": 1.109997,
+      "audio_sec": 16.92
+    },
+    "ru_ru_1": {
+      "hyp": "Мадагаскар намного больше других и является самобытным континентом в том, что касается дикой природы.",
+      "sec": 0.67013,
+      "audio_sec": 11.52
+    },
+    "ru_ru_2": {
+      "hyp": "Во всех научных вопросах, включая психологию, были приняты взгляды Аристотеля.",
+      "sec": 0.615517,
+      "audio_sec": 8.64
+    },
+    "ru_ru_3": {
+      "hyp": "В різничних містах Ріма були встановлені більші телевізіонної екрани, з помом люди могли наблюдають за церемонією.",
+      "sec": 0.657485,
+      "audio_sec": 7.92
+    },
+    "ru_ru_4": {
+      "hyp": "Причини дебатів стали різномасія затрат на оказання матеріальної підтримки і восновлення з даній після урагана Катріна. Которые некоторые фискальные консерваторы в шутку назвали новоарлианской сделкой Буша.",
+      "sec": 1.378215,
+      "audio_sec": 19.44
+    },
+    "ru_ru_5": {
+      "hyp": "В 1990 роду він був додавлен в списку всім насліддя, знаходящогося під угрози із опасності зі сторони піску в пустині.",
+      "sec": 0.72605,
+      "audio_sec": 10.44
+    },
+    "ru_ru_6": {
+      "hyp": "Согласно ядерному управлению Японией, на заводе были обнаружены радиоактивные цели и ют.",
+      "sec": 0.454986,
+      "audio_sec": 7.2
+    },
+    "ru_ru_7": {
+      "hyp": "Надлежащее использование блогов может дать учащимся возможность стать более аналитичными и критичными. Путём активного отклика на интернет-материалы учащиеся могут определять свою позицию в контексте чужих работ, а также излагав свои собственные взгляды на конкретные вопросы. Аравик 2002.",
+      "sec": 2.381754,
+      "audio_sec": 27.0
+    },
+    "ru_ru_8": {
+      "hyp": "Только мутации в клетках зародышевой линии могут передаваться далее детям, в то время как мутации где-то ещё могут привести к гибели клеток или раку.",
+      "sec": 0.700062,
+      "audio_sec": 11.52
+    },
+    "ru_ru_9": {
+      "hyp": "Не оскверняйте це місце, нанося або вицарапиває графіті на об'єкти вокруг.",
+      "sec": 0.425931,
+      "audio_sec": 5.94
+    },
+    "ru_ru_10": {
+      "hyp": "Когда все доступные ресурсы эффективно используются во всех функциональных подразделениях организаций, то могут появиться креативность и изобретательность.",
+      "sec": 0.828352,
+      "audio_sec": 15.12
+    },
+    "ru_ru_11": {
+      "hyp": "Серія Asus і PC, раніше представлена во всьому мірі з орієнтацією на такі фактори, як економія серед і функціональність, стала гарячою темою водою місяця інформаційних технологій в Tyway в 2007 роду.",
+      "sec": 1.131589,
+      "audio_sec": 16.32
+    },
+    "ru_ru_12": {
+      "hyp": "Переносчиками являються свині. Под которых через комаров болезнь затем передаётся человеку.",
+      "sec": 0.625133,
+      "audio_sec": 7.92
+    },
+    "ru_ru_13": {
+      "hyp": "Также может быть выгодно купить вилкард. Которая позволяет посещать национальный парк ЮАР, либо Выброшно, либо все.",
+      "sec": 0.669539,
+      "audio_sec": 9.18
+    },
+    "ru_ru_14": {
+      "hyp": "Только мутации в клетках зародышевой линии могут передаваться далее детям, в то время как мутации где-то ещё могут привести к гибели клеток или раку.",
+      "sec": 0.679344,
+      "audio_sec": 11.28
+    },
+    "ru_ru_15": {
+      "hyp": "Энергия кундалини, энергия просветления. В кундалине йоги пробуждаются через позы йоги, дыхательные упражнения, мантры и визуализации.",
+      "sec": 0.82787,
+      "audio_sec": 11.82
+    },
+    "ru_ru_16": {
+      "hyp": "Султан Марокке перестроїл міст під названням Еддар Ельбєйда, а іспанські торговці, задавши тут торговий бази, назвали його Касабланка.",
+      "sec": 0.730689,
+      "audio_sec": 11.76
+    },
+    "ru_ru_17": {
+      "hyp": "Так же як луна притягиє землю, притом визиває приліви, таким лічний путь водійснює на галактику в стрільце.",
+      "sec": 0.591448,
+      "audio_sec": 8.28
+    },
+    "ru_ru_18": {
+      "hyp": "В частності утверджається, що можна приділити, лжоть ли чоловік припоможі правильної інтерпретації його мікровиражень.",
+      "sec": 0.596482,
+      "audio_sec": 8.34
+    },
+    "ru_ru_19": {
+      "hyp": "53-летний Коома начал свою деятельность на посту губернатора. В начале этого года и подписал законопроект о легализации однополых браков в прошлом месяце.",
+      "sec": 0.825889,
+      "audio_sec": 11.64
+    }
+  },
+  "corpus55_file": {
+    "en_us_0": {
+      "hyp": "However, due to the slow communication channels. Styles in the West could lag behind by 25 to 30 years.",
+      "sec": 0.223764,
+      "audio_sec": 10.56,
+      "pack": "en-ru-uk",
+      "lang": "en"
+    },
+    "en_us_1": {
+      "hyp": "All nouns alongside the world's safe for you always begin with a capital letter even in the middle of a sentence.",
+      "sec": 0.168289,
+      "audio_sec": 8.76,
+      "pack": "en-ru-uk",
+      "lang": "en"
+    },
+    "en_us_2": {
+      "hyp": "To the north and within Easy Reach is the romantic and fascinating town of Centra and which was made famous to foreigners after a glowing account of its splendorous recorded by Lord Byron.",
+      "sec": 0.228,
+      "audio_sec": 11.46,
+      "pack": "en-ru-uk",
+      "lang": "en"
+    },
+    "en_us_3": {
+      "hyp": "The cabbage juice changes color depending on how acetic, basic alkaline the chemical is.",
+      "sec": 0.125313,
+      "audio_sec": 5.76,
+      "pack": "en-ru-uk",
+      "lang": "en"
+    },
+    "en_us_4": {
+      "hyp": "Many people don't think about them as dinosaurs because they have feathers and can fly.",
+      "sec": 0.100094,
+      "audio_sec": 4.32,
+      "pack": "en-ru-uk",
+      "lang": "en"
+    },
+    "ru_ru_0": {
+      "hyp": "В Древнем Китае использовали уникальный способ обозначения периодов времени. Каждый этап Китая или каждая семья, находившаяся у власти, были особой династией.",
+      "sec": 0.351663,
+      "audio_sec": 16.92,
+      "pack": "en-ru-uk",
+      "lang": "ru"
+    },
+    "ru_ru_1": {
+      "hyp": "Мадагаскар намного больше других и является самобытным континентом в том, что касается дикой природы.",
+      "sec": 0.188073,
+      "audio_sec": 11.52,
+      "pack": "en-ru-uk",
+      "lang": "ru"
+    },
+    "ru_ru_2": {
+      "hyp": "Во всех научных вопросах, включая психологию, были приняты взгляды Аристотеля.",
+      "sec": 0.157307,
+      "audio_sec": 8.64,
+      "pack": "en-ru-uk",
+      "lang": "ru"
+    },
+    "ru_ru_3": {
+      "hyp": "В различных местах Рима были установлены большие телевизионные экраны, с помощью которых люди могли наблюдать за церемонией.",
+      "sec": 0.157409,
+      "audio_sec": 7.92,
+      "pack": "en-ru-uk",
+      "lang": "ru"
+    },
+    "ru_ru_4": {
+      "hyp": "Причиной дебатов стали разногласия относительно затрат на оказание материальной поддержки и восстановления зданий после урагана «Катрина». Которые некоторые фискальные консерваторы в шутку назвали новоарлианской сделкой Буша.",
+      "sec": 0.354824,
+      "audio_sec": 19.44,
+      "pack": "en-ru-uk",
+      "lang": "ru"
+    },
+    "es_419_0": {
+      "hyp": "Se recomienda enfáticamente a los viajeros que se informen sobre cualquier riesgo del clima extremo en el área que visitan, dado que ello pueda afectar sus planes de viaje.",
+      "sec": 0.188095,
+      "audio_sec": 12.84,
+      "pack": "en-es-it-pt",
+      "lang": "es"
+    },
+    "es_419_1": {
+      "hyp": "El uso adecuado de los blogs puede empoderar a los alumnos para que sean más analíticos y críticos. A través de la respuesta activa a los contenidos de internet. Pueden definir sus posturas en el contexto de los escritos de otros, además de establecer sus perspectivas sobre temas específicos. Orabec 2002.",
+      "sec": 0.340386,
+      "audio_sec": 21.36,
+      "pack": "en-es-it-pt",
+      "lang": "es"
+    },
+    "es_419_2": {
+      "hyp": "Fue tanta la cantidad de gente que se concentró que no todos pudieron acceder al funeral en la plaza de San Pedro.",
+      "sec": 0.137807,
+      "audio_sec": 9.72,
+      "pack": "en-es-it-pt",
+      "lang": "es"
+    },
+    "es_419_3": {
+      "hyp": "Esto parece tener sentido, ya que en la tierra no se percibe su movimiento, ¿cierto?",
+      "sec": 0.103641,
+      "audio_sec": 8.58,
+      "pack": "en-es-it-pt",
+      "lang": "es"
+    },
+    "es_419_4": {
+      "hyp": "Carpaneo participó en dos carreras individuales del campeonato, aparte de la competencia del miércoles.",
+      "sec": 0.109274,
+      "audio_sec": 10.62,
+      "pack": "en-es-it-pt",
+      "lang": "es"
+    },
+    "it_it_0": {
+      "hyp": "Il blog è uno strumento che si prefigge di incoraggiare la collaborazione e sviluppare l'apprendimento degli studenti ben oltre alla giornata scolastica normale.",
+      "sec": 0.170935,
+      "audio_sec": 11.52,
+      "pack": "en-es-it-pt",
+      "lang": "it"
+    },
+    "it_it_1": {
+      "hyp": "Sotto il ponte lo spazio in verticale libero è di 15 metri. La costruzione è terminata nell'agosto del 2011. Ma l'apertura al traffico è avvenuta solo nel marzo 2017.",
+      "sec": 0.235024,
+      "audio_sec": 16.08,
+      "pack": "en-es-it-pt",
+      "lang": "it"
+    },
+    "it_it_2": {
+      "hyp": "Se avete visto il film Il mistero dei Templari, potreste pensare che sul retro della dichiarazione di indipendenza sia disegnata una mappa del tesoro.",
+      "sec": 0.174074,
+      "audio_sec": 11.4,
+      "pack": "en-es-it-pt",
+      "lang": "it"
+    },
+    "it_it_3": {
+      "hyp": "Coni idrogeno si intendono dei protoni cui sono stati strappati via gli elettroni, dato che gli atomi di idrogeno sono formati da un protone e da un elettrone.",
+      "sec": 0.172644,
+      "audio_sec": 11.28,
+      "pack": "en-es-it-pt",
+      "lang": "it"
+    },
+    "it_it_4": {
+      "hyp": "L'incidente è avvenuto in alta montagna e si ritiene sia stato causato da fuoco nemico.",
+      "sec": 0.105179,
+      "audio_sec": 7.08,
+      "pack": "en-es-it-pt",
+      "lang": "it"
+    },
+    "pt_br_0": {
+      "hyp": "Segundo informações, ele estava na casa dos 20 anos. Em uma declaração, Biber disse que, embora eu não tivesse presente nem diretamente envolvido neste trágico incidente. Meus pensamentos e orações estão com a família da vítima.",
+      "sec": 0.278107,
+      "audio_sec": 17.76,
+      "pack": "en-es-it-pt",
+      "lang": "pt"
+    },
+    "pt_br_1": {
+      "hyp": "Construída pelos egípcios no século 3 a.C., a grande pirâmide é uma das muitas grandes estruturas da pirâmide construídas para honrar faraós mortos.",
+      "sec": 0.191456,
+      "audio_sec": 13.62,
+      "pack": "en-es-it-pt",
+      "lang": "pt"
+    },
+    "pt_br_2": {
+      "hyp": "Jean Carlos feziquela perdeu o controle do carro e acabou a corrida logo após a largada.",
+      "sec": 0.110836,
+      "audio_sec": 8.4,
+      "pack": "en-es-it-pt",
+      "lang": "pt"
+    },
+    "pt_br_3": {
+      "hyp": "O romantismo tinha um grande elemento de determinismo cultural, extraído de escritores como Goat, Fist e Skelegel.",
+      "sec": 0.330248,
+      "audio_sec": 10.68,
+      "pack": "en-es-it-pt",
+      "lang": "pt"
+    },
+    "pt_br_4": {
+      "hyp": "O scarfolding não é um método de aprendizado, mas se uma ajuda para alunos que estão passando por uma nova experiência de aprendizado. Como usar um computador ou começaram um novo projeto?",
+      "sec": 0.195861,
+      "audio_sec": 12.72,
+      "pack": "en-es-it-pt",
+      "lang": "pt"
+    },
+    "fr_fr_0": {
+      "hyp": "L'accident a eu lieu en terrain montagneux et il semblerait que cela ait été causé par un incendie malveillant.",
+      "sec": 0.293345,
+      "audio_sec": 10.2,
+      "pack": "fr-de",
+      "lang": "fr"
+    },
+    "fr_fr_1": {
+      "hyp": "Nous sommes d'accord avec la déclaration de l'USOC, Comité olympique des États-Unis, selon laquelle les intérêts de nos athlètes et de nos clubs, ainsi que de leur sport, pour être mieux servis. Peut être fait en allant de l'avant et en procédant plutôt à des changements significatifs au sein de notre organisation qu'à la révocation d'accréditation.",
+      "sec": 0.713577,
+      "audio_sec": 23.4,
+      "pack": "fr-de",
+      "lang": "fr"
+    },
+    "fr_fr_2": {
+      "hyp": "Il a ajouté qu'on ne devrait cependant pas leur demander d'assumer des obligations qui dépassent leur stade de développement, de responsabilité et leur capacité.",
+      "sec": 0.237853,
+      "audio_sec": 8.28,
+      "pack": "fr-de",
+      "lang": "fr"
+    },
+    "fr_fr_3": {
+      "hyp": "Rugissement du tigre ne ressemble pas au rugissement en plus du vient, mais plutôt à une phrase dont les mots seraient des cris et des grondements.",
+      "sec": 0.276026,
+      "audio_sec": 10.2,
+      "pack": "fr-de",
+      "lang": "fr"
+    },
+    "fr_fr_4": {
+      "hyp": "Le même mois, un autre avion de ligne a fait une sortie de piste à Machad et heurté un mur, tuant ainsi 17 personnes.",
+      "sec": 0.244317,
+      "audio_sec": 8.34,
+      "pack": "fr-de",
+      "lang": "fr"
+    },
+    "de_de_0": {
+      "hyp": "Für die besten Aussichten auf Hongkong sollten sie die Insel verlassen und zum gegenüberliegenden Ufer von Kovlum fahren.",
+      "sec": 0.218835,
+      "audio_sec": 17.94,
+      "pack": "fr-de",
+      "lang": "de"
+    },
+    "de_de_1": {
+      "hyp": "Er griff auch alles an, was ins Wasser kam. Selbst ein großer Dinosaurier wie der T-Rex war ihm nicht gewachsen.",
+      "sec": 0.289489,
+      "audio_sec": 11.16,
+      "pack": "fr-de",
+      "lang": "de"
+    },
+    "de_de_2": {
+      "hyp": "Wenn Sie den Film «Das Vermächtnis der Tempelritter» gesehen haben, denken Sie vielleicht, dass auf der Rückseite der Unabhängigkeitserklärung eine Schatzkarte gezeichnet wurde.",
+      "sec": 0.348287,
+      "audio_sec": 12.42,
+      "pack": "fr-de",
+      "lang": "de"
+    },
+    "de_de_3": {
+      "hyp": "Es leben noch viele Männer und Frauen, die ihre Zeit, die überlebt haben, und viele weitere mit Angehörigen, die dort ermordet wurden, oder sich zu Tode arbeiteten, Juden und Nichtjuden gleichermaßen.",
+      "sec": 0.29576,
+      "audio_sec": 10.68,
+      "pack": "fr-de",
+      "lang": "de"
+    },
+    "de_de_4": {
+      "hyp": "Die Höhle befindet sich auf der Spitze eines der Berge nördlich von Mekka und ist zum Rest der Welt völlig isoliert.",
+      "sec": 0.272387,
+      "audio_sec": 9.9,
+      "pack": "fr-de",
+      "lang": "de"
+    },
+    "kk_kz_0": {
+      "hyp": "АҚШ-тың гимнастика федерациясы АҚШ Олимпиада комитетінің хатын қолдайды және біздің барлық спортсмендер үшін қоршаған ортаның қауіпсіздігін арттырудың абсолютті қажеттілігін мойындайды.",
+      "sec": 0.658023,
+      "audio_sec": 14.88,
+      "pack": "kk-ky",
+      "lang": "kk"
+    },
+    "kk_kz_1": {
+      "hyp": "Оны Вичи француздар билеген, бұл 1940 жылы немістермен бейбіт келісім жасасқан және соғысудың орнына жаулаушылармен бірге жұмыс істеген француздар болды.",
+      "sec": 0.899288,
+      "audio_sec": 24.36,
+      "pack": "kk-ky",
+      "lang": "kk"
+    },
+    "kk_kz_2": {
+      "hyp": "Ешкілер алғаш рет қол үйретілген уақыт Иранның Загроз тауларында шамамен 1000 жыл бұрын деп саналады.",
+      "sec": 0.671948,
+      "audio_sec": 16.44,
+      "pack": "kk-ky",
+      "lang": "kk"
+    },
+    "kk_kz_3": {
+      "hyp": "Сондықтан бұл пішімнің арақатынасы ең қарапайым бүтін санның қатынасын алу үшін 12-ге бөлу үшті екі деп аталады.",
+      "sec": 0.481647,
+      "audio_sec": 11.82,
+      "pack": "kk-ky",
+      "lang": "kk"
+    },
+    "kk_kz_4": {
+      "hyp": "Ватикан қаласы халқының саны шамамен 800. Бұл дүние жүзіндегі ең шағын тәуелсіз ел және халық саны ең аз ел.",
+      "sec": 0.714042,
+      "audio_sec": 17.34,
+      "pack": "kk-ky",
+      "lang": "kk"
+    },
+    "ky_kg_0": {
+      "hyp": "Спектрдин башка жагынан караганда адам жамаат жасап жаткан нерселердин баарын өзгөртүп, аны өзүнө ылайыкташтыруусу керек деп сезген таанылгыс инсанга айланат.",
+      "sec": 0.523482,
+      "audio_sec": 12.36,
+      "pack": "kk-ky",
+      "lang": "ky"
+    },
+    "ky_kg_1": {
+      "hyp": "Колуңуздун нымы сырткы катмарлар менен реакцияга киргенде күлкүлүү болот жана кабык сымал нерсе пайда болот.",
+      "sec": 0.377807,
+      "audio_sec": 7.8,
+      "pack": "kk-ky",
+      "lang": "ky"
+    },
+    "ky_kg_2": {
+      "hyp": "Европа тарыхындагы ушул кезде кудуретке да, байлыкка да ээ болгон католикалык чиркөө катуу көзөмөлдөнө баштаган.",
+      "sec": 0.380708,
+      "audio_sec": 8.64,
+      "pack": "kk-ky",
+      "lang": "ky"
+    },
+    "ky_kg_3": {
+      "hyp": "Аймактар аралык автобекеттен дарыянын аркы жээги автобуста эртеден кечке чейин каттаганы менен, көпчүлүгү өзгөчө Чыгыш жана Жакар Бумтанг каттамадагылар саат 6:30дан баштап 7:30га чейин убакытта жөнөйт.",
+      "sec": 0.810727,
+      "audio_sec": 18.78,
+      "pack": "kk-ky",
+      "lang": "ky"
+    },
+    "ky_kg_4": {
+      "hyp": "Ангел континум мамилесинин уюмдарга өндүрүмдүүлүгүн жогорулатууга жардам берүүдө колдонулуучу ыкма катары түшүндүрөт.",
+      "sec": 0.402638,
+      "audio_sec": 9.48,
+      "pack": "kk-ky",
+      "lang": "ky"
+    },
+    "uz_uz_0": {
+      "hyp": "Siz şuningdek özingiznikidan boşqa hukumatlar maslahatini olişni xohlaşingiz mumkin. Biroq bularning maslahati özlarining fuqarolari uçun möljallangan.",
+      "sec": 0.416637,
+      "audio_sec": 13.68,
+      "pack": "uz",
+      "lang": "uz-Latn"
+    },
+    "uz_uz_1": {
+      "hyp": "Internet özida ommaviy hamda şaxslararo aloqa elementlarini mujassamlaştiradi.",
+      "sec": 0.230751,
+      "audio_sec": 6.6,
+      "pack": "uz",
+      "lang": "uz-Latn"
+    },
+    "uz_uz_2": {
+      "hyp": "Olimlar, sayyoralar qanday qilib şakllanişini, ayniqsa, yer qanday şakllanganini tuşunişga umid qiladilar. Çunki kometalar ança avval yer bilan töqnaşgan.",
+      "sec": 0.474054,
+      "audio_sec": 15.12,
+      "pack": "uz",
+      "lang": "uz-Latn"
+    },
+    "uz_uz_3": {
+      "hyp": "Masalan, dunyodagi eng keng suratga oliş formati 35 bölib, bu aniq fotopolyonkalar davri yakunida ustun bölgan. Fotopolyonka ölçam bölgan.",
+      "sec": 0.278402,
+      "audio_sec": 8.64,
+      "pack": "uz",
+      "lang": "uz-Latn"
+    },
+    "uz_uz_4": {
+      "hyp": "Kirçner xonim Argentina teatrida prezidentlikka nomzodini qöyişni niyat qilganini eʼlon qildi. Xuddi şu joyda u 2005-yili Buyunos Ayris provinsiyasi delegatsiyasi aʼzosi sifatida Senat uçun öz kompaniyasini boşlagandi.",
+      "sec": 0.792635,
+      "audio_sec": 21.48,
+      "pack": "uz",
+      "lang": "uz-Latn"
+    },
+    "pl_pl_0": {
+      "hyp": "Podróżni zwiedzający państwa obłożone szczególnie wysokimi podatkami mogą czasem zaoszczędzić sporo pieniędzy, szczególnie na takich towarach jak alkohol i tytoń.",
+      "sec": 0.366182,
+      "audio_sec": 12.12,
+      "pack": "pl-cs-sk",
+      "lang": "pl"
+    },
+    "pl_pl_1": {
+      "hyp": "Większość mniejszych wysp to narody niezależne lub sprzymierzone z Francją i słynące jako luksusowe nadmalskie miejscowości wypoczynkowe.",
+      "sec": 0.244075,
+      "audio_sec": 7.68,
+      "pack": "pl-cs-sk",
+      "lang": "pl"
+    },
+    "pl_pl_2": {
+      "hyp": "Zgodnie z oświadczeniem biura gubernatora wśród danych było 19 policjantów.",
+      "sec": 0.200846,
+      "audio_sec": 6.6,
+      "pack": "pl-cs-sk",
+      "lang": "pl"
+    },
+    "pl_pl_3": {
+      "hyp": "Dzieci umieszcza się w pieczy zastępczej zrozumienitych przyczyn, jak zaniedbanie wykorzystywanie, a nawet wymuszenia.",
+      "sec": 0.222354,
+      "audio_sec": 7.68,
+      "pack": "pl-cs-sk",
+      "lang": "pl"
+    },
+    "pl_pl_4": {
+      "hyp": "Jak twierdzi Japońska Agencja Nutralna, w elektrowni wykryto radioaktywny CS oraz JOD.",
+      "sec": 0.218869,
+      "audio_sec": 7.26,
+      "pack": "pl-cs-sk",
+      "lang": "pl"
+    }
+  },
+  "uz5_latin_russian": {
+    "uz_uz_0": {
+      "hyp": "Siz şuningdek özingiznikidan boşqa hukumatlar maslahatini olişni xohlaşingiz mumkin. Biroq ularning maslahati özlarining fuqarolari uçun möljallangan.",
+      "sec": 0.418264,
+      "audio_sec": 13.68
+    },
+    "uz_uz_1": {
+      "hyp": "Internet özida ommaviy hamda şaxslararo aloqa elementlarini mujassamlaştiradi.",
+      "sec": 0.235593,
+      "audio_sec": 6.6
+    },
+    "uz_uz_2": {
+      "hyp": "Olimlar, sayyoralar qanday qilib şakllanişini, ayniqsa yer qanday şakllanganini tuşunişga umid qiladilar. Çunki kometalar ança avval yer bilan töqnaşgan.",
+      "sec": 0.491688,
+      "audio_sec": 15.12
+    },
+    "uz_uz_3": {
+      "hyp": "Masalan, dunyodagi eng keng suratga oliş formati 35 bölib, bu aniq fotopolyonkalar davri yakunda ustun bölgan. Fotopolyonka ölçam bölgan.",
+      "sec": 0.315862,
+      "audio_sec": 8.64
+    },
+    "uz_uz_4": {
+      "hyp": "Kirçner xonim Argentina teatrida prezidentlikka nomzodini qöyişni niyat qilganini eʼlon qildi. Xuddi şu joyda u 2005-yili Buyunos Aires provinsiyasi delegatsiyasi aʼzosi sifatida Senat uçun öz kompaniyasini boşlagandi.",
+      "sec": 0.787251,
+      "audio_sec": 21.48
+    }
+  }
+}

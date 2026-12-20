@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
+<rect width="960" height="470" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
+<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">GigaAM-Multilingual-v2 — WER на 11 языках: INT8 (847 МБ) vs INT4 (578 МБ)</text>
+<text x="28" y="58" font-size="12.5" fill="#4b5563">55 клипов FLEURS на HONOR Pad 10 (ARM64) · матричные веса −37,5%, пакет −31,8%</text>
+<rect x="28" y="72" width="12" height="12" rx="2" fill="#94a3b8"/>
+<text x="46" y="82" font-size="12" fill="#374151">INT8 HONOR (847 МБ)</text>
+<rect x="212.8" y="72" width="12" height="12" rx="2" fill="#2563eb"/>
+<text x="230.8" y="82" font-size="12" fill="#374151">INT4 HONOR (578 МБ)</text>
+<line x1="64" y1="394.0" x2="928" y2="394.0" stroke="#e5e7eb"/>
+<text x="56" y="398.0" font-size="11" fill="#6b7280" text-anchor="end">0%</text>
+<line x1="64" y1="336.8" x2="928" y2="336.8" stroke="#e5e7eb"/>
+<text x="56" y="340.8" font-size="11" fill="#6b7280" text-anchor="end">5%</text>
+<line x1="64" y1="279.6" x2="928" y2="279.6" stroke="#e5e7eb"/>
+<text x="56" y="283.6" font-size="11" fill="#6b7280" text-anchor="end">10%</text>
+<line x1="64" y1="222.4" x2="928" y2="222.4" stroke="#e5e7eb"/>
+<text x="56" y="226.4" font-size="11" fill="#6b7280" text-anchor="end">15%</text>
+<line x1="64" y1="165.2" x2="928" y2="165.2" stroke="#e5e7eb"/>
+<text x="56" y="169.2" font-size="11" fill="#6b7280" text-anchor="end">20%</text>
+<line x1="64" y1="108.0" x2="928" y2="108.0" stroke="#e5e7eb"/>
+<text x="56" y="112.0" font-size="11" fill="#6b7280" text-anchor="end">25%</text>
+<rect x="77.3" y="381.0" width="24.0" height="13.0" rx="3" fill="#94a3b8"/>
+<rect x="105.3" y="381.0" width="24.0" height="13.0" rx="3" fill="#2563eb"/>
+<text x="103.3" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">RU</text>
+<text x="103.3" y="430" font-size="10.5" font-weight="600" fill="#6b7280" text-anchor="middle">Δ 0,0</text>
+<rect x="155.8" y="384.8" width="24.0" height="9.2" rx="3" fill="#94a3b8"/>
+<rect x="183.8" y="366.3" width="24.0" height="27.7" rx="3" fill="#2563eb"/>
+<text x="181.8" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">IT</text>
+<text x="181.8" y="430" font-size="10.5" font-weight="600" fill="#b45309" text-anchor="middle">Δ +1,6</text>
+<rect x="234.4" y="350.3" width="24.0" height="43.7" rx="3" fill="#94a3b8"/>
+<rect x="262.4" y="341.6" width="24.0" height="52.4" rx="3" fill="#2563eb"/>
+<text x="260.4" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">ES</text>
+<text x="260.4" y="430" font-size="10.5" font-weight="600" fill="#b45309" text-anchor="middle">Δ +0,8</text>
+<rect x="312.9" y="333.8" width="24.0" height="60.2" rx="3" fill="#94a3b8"/>
+<rect x="340.9" y="363.9" width="24.0" height="30.1" rx="3" fill="#2563eb"/>
+<text x="338.9" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">DE</text>
+<text x="338.9" y="430" font-size="10.5" font-weight="600" fill="#15803d" text-anchor="middle">Δ -2,6</text>
+<rect x="391.5" y="321.0" width="24.0" height="73.0" rx="3" fill="#94a3b8"/>
+<rect x="419.5" y="321.0" width="24.0" height="73.0" rx="3" fill="#2563eb"/>
+<text x="417.5" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">KK</text>
+<text x="417.5" y="430" font-size="10.5" font-weight="600" fill="#6b7280" text-anchor="middle">Δ 0,0</text>
+<rect x="470.0" y="306.0" width="24.0" height="88.0" rx="3" fill="#94a3b8"/>
+<rect x="498.0" y="293.4" width="24.0" height="100.6" rx="3" fill="#2563eb"/>
+<text x="496.0" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">KY</text>
+<text x="496.0" y="430" font-size="10.5" font-weight="600" fill="#b45309" text-anchor="middle">Δ +1,1</text>
+<rect x="548.5" y="295.0" width="24.0" height="99.0" rx="3" fill="#94a3b8"/>
+<rect x="576.5" y="295.0" width="24.0" height="99.0" rx="3" fill="#2563eb"/>
+<text x="574.5" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">UZ</text>
+<text x="574.5" y="430" font-size="10.5" font-weight="600" fill="#6b7280" text-anchor="middle">Δ 0,0</text>
+<rect x="627.1" y="284.0" width="24.0" height="110.0" rx="3" fill="#94a3b8"/>
+<rect x="655.1" y="284.0" width="24.0" height="110.0" rx="3" fill="#2563eb"/>
+<text x="653.1" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">EN</text>
+<text x="653.1" y="430" font-size="10.5" font-weight="600" fill="#6b7280" text-anchor="middle">Δ 0,0</text>
+<rect x="705.6" y="280.3" width="24.0" height="113.7" rx="3" fill="#94a3b8"/>
+<rect x="733.6" y="266.1" width="24.0" height="127.9" rx="3" fill="#2563eb"/>
+<text x="731.6" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">FR</text>
+<text x="731.6" y="430" font-size="10.5" font-weight="600" fill="#b45309" text-anchor="middle">Δ +1,2</text>
+<rect x="784.2" y="254.9" width="24.0" height="139.1" rx="3" fill="#94a3b8"/>
+<rect x="812.2" y="239.4" width="24.0" height="154.6" rx="3" fill="#2563eb"/>
+<text x="810.2" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">PL</text>
+<text x="810.2" y="430" font-size="10.5" font-weight="600" fill="#b45309" text-anchor="middle">Δ +1,4</text>
+<rect x="862.7" y="201.8" width="24.0" height="192.2" rx="3" fill="#94a3b8"/>
+<rect x="890.7" y="247.6" width="24.0" height="146.4" rx="3" fill="#2563eb"/>
+<text x="888.7" y="414" font-size="12" font-weight="600" fill="#1f2937" text-anchor="middle">PT</text>
+<text x="888.7" y="430" font-size="10.5" font-weight="600" fill="#15803d" text-anchor="middle">Δ -4,0</text>
+<line x1="181.8" y1="363.3" x2="181.8" y2="166.0" stroke="#d97706" stroke-width="1.3" stroke-dasharray="3,2"/>
+<rect x="124.1" y="144.0" width="115.5" height="22" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+<text x="181.8" y="159.0" font-size="10.5" font-weight="700" fill="#92400e" text-anchor="middle">пропал год 2017</text>
+<line x1="810.2" y1="236.4" x2="810.2" y2="134.0" stroke="#d97706" stroke-width="1.3" stroke-dasharray="3,2"/>
+<rect x="717.4" y="112.0" width="141.5" height="22" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+<text x="788.2" y="127.0" font-size="10.5" font-weight="700" fill="#92400e" text-anchor="middle">F1 пункт. 67% → 36%</text>
+<text x="28" y="456" font-size="10.5" fill="#4b5563">Δ = INT4 − INT8 на HONOR (п.п.). ИТОГО (1 210 слов): HONOR 7,5% (91) → 7,4% (90); Linux 7,1% → 7,4%. Меньше — лучше.</text>
+</svg>
