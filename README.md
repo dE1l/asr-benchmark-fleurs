@@ -23,3 +23,7 @@ python3 score_tinyasr.py
 ## Источник аудио и эталонных текстов
 
 [Google FLEURS](https://huggingface.co/datasets/google/fleurs), тестовая выборка, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Исходные моно WAV (16 кГц) перекодированы в моно MP3 (64 кбит/с).
+
+## Новые записи
+
+[Бенчмарк реальной речи](real-speech/README.md) запускает GigaAM-v3, v4, Multilingual v2, TinyASR и Whisper на пользовательских записях и собирает расшифровки и WER. Личные аудиозаписи в репозиторий не входят.
