@@ -159,10 +159,31 @@ def transcribe_multilingual(wavs, args, folder):
         yield clip, row['hyp'], row['decode_sec']
 
 
-def write_report(output, metadata, records):
+def diff_excerpts(reference, hypothesis, context=3):
+    tokens = word_diff(reference, hypothesis).split()
+    changed = [i for i, token in enumerate(tokens) if token.startswith(('~~', '**'))]
+    spans = []
+    for index in changed:
+        start = max(0, index - context)
+        end = min(len(tokens), index + context + 1)
+        if spans and start <= spans[-1][1]:
+            spans[-1] = (spans[-1][0], max(end, spans[-1][1]))
+        else:
+            spans.append((start, end))
+    return [('… ' if start else '') + ' '.join(tokens[start:end]) + (' …' if end < len(tokens) else '')
+            for start, end in spans]
+
+
+def write_results(output, metadata, records):
     (output / 'results.json').write_text(json.dumps({'metadata': metadata, 'results': records}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    lines = ['# Результаты распознавания', '', 'WER сравнивает вывод с предоставленным текстом. Проверьте эталоны по аудио.', '',
-             '| Модель | Записей | Ошибок / слов | WER |', '|---|---:|---:|---:|']
+
+
+def write_report(output, metadata, records):
+    write_results(output, metadata, records)
+    lines = ['# Сравнение распознавания речи', '',
+             'WER сравнивает результат с предоставленным эталоном. Сверьте эталоны с аудио перед выводами.', '',
+             '## Сводка по моделям', '',
+             '| Модель | Записей с эталоном / всего | Ошибок / слов | WER |', '|---|---:|---:|---:|']
     for model in metadata['models']:
         rows = [r for r in records if r['model'] == model]
         scored = [r for r in rows if 'wer' in r]
@@ -170,25 +191,51 @@ def write_report(output, metadata, records):
         words = sum(r['reference_words'] for r in scored)
         score = f'{100 * errors / words:.1f}%' if words else '—'
         count = f'{errors} / {words}' if words else '—'
-        lines.append(f'| {model} | {len(rows)} | {count} | {score} |')
-    lines += ['', 'WER рассчитан по записям, для которых указан эталон. В results.json сохранён результат каждой записи.', '',
-              '## Разница между моделями', '',
-              'Число замен, пропусков и вставок между нормализованными текстами. Это не WER и не оценка правильности.', '']
-    for clip in dict.fromkeys(row['id'] for row in records):
+        lines.append(f'| {model} | {len(scored)} / {len(rows)} | {count} | {score} |')
+    lines += ['', 'Общий WER рассчитан по всем словам доступных эталонов. Распознавания без эталона в него не входят.', '',
+              'В примерах ~~зачёркнуты~~ слова из эталона, а **жирным** показаны слова модели. '
+              'Сравнение без регистра и пунктуации, `ё` приведена к `е`. Многоточие обозначает пропущенный в отчёте контекст.', '']
+    clips = list(dict.fromkeys(row['id'] for row in records))
+    for clip in clips:
         rows = [row for row in records if row['id'] == clip]
-        lines += [f'### {clip}', '', '| Модель | ' + ' | '.join(row['model'] for row in rows) + ' |',
-                  '|---|' + '---:|' * len(rows)]
-        for left in rows:
-            values = [str(distance(normalize(left['text']).split(), normalize(right['text']).split())) for right in rows]
-            lines.append('| ' + left['model'] + ' | ' + ' | '.join(values) + ' |')
+        lines += [f'## Запись {clip}', '']
+        if len(clips) > 1:
+            lines += ['| Модель | Ошибок / слов | WER |', '|---|---:|---:|']
+            for row in rows:
+                count = f"{row['word_errors']} / {row['reference_words']}" if 'wer' in row else '—'
+                score = f"{100 * row['wer']:.1f}%" if 'wer' in row else '—'
+                lines.append(f"| {row['model']} | {count} | {score} |")
+            lines.append('')
+        lines += ['### Отличия от эталона', '']
+        if not any('reference' in row for row in rows):
+            lines += ['Эталон не задан. Полные расшифровки доступны ниже.', '']
+        else:
+            for row in rows:
+                lines += [f"**{row['model']}**", '']
+                if 'reference' not in row:
+                    lines += ['Эталон не задан.', '']
+                    continue
+                excerpts = diff_excerpts(row['reference'], row['text'])
+                lines += [f'- {excerpt}' for excerpt in excerpts] if excerpts else ['Совпадает после нормализации.']
+                lines.append('')
+        lines += ['### Отличия между моделями', '',
+                  'Число замен, пропусков и вставок между нормализованными текстами. Это не WER и не оценка правильности.', '',
+                  '| Модель | ' + ' | '.join(row['model'] for row in rows) + ' |', '|---|' + '---:|' * len(rows)]
+        words = [normalize(row['text']).split() for row in rows]
+        differences = [[0] * len(rows) for _ in rows]
+        for i in range(len(rows)):
+            for j in range(i + 1, len(rows)):
+                differences[i][j] = differences[j][i] = distance(words[i], words[j])
+        for row, values in zip(rows, differences):
+            lines.append('| ' + row['model'] + ' | ' + ' | '.join(map(str, values)) + ' |')
         lines.append('')
-    lines += ['## Расшифровки', '']
-    for row in records:
-        lines += [f"### {row['id']} — {row['model']}", '', row['text'], '']
-        if 'reference' in row:
-            lines += ['Эталон:', '', row['reference'], '',
-                      'Сравнение после нормализации: ~~пропущено или заменено~~, **добавлено или заменено**.', '',
-                      word_diff(row['reference'], row['text']), '']
+        references = list(dict.fromkeys(row['reference'] for row in rows if 'reference' in row))
+        if len(references) > 1:
+            raise ValueError('different references for recording ' + clip)
+        if references:
+            lines += ['<details>', '<summary>Эталон</summary>', '', references[0], '', '</details>', '']
+        for row in rows:
+            lines += ['<details>', f"<summary>Полный текст — {row['model']}</summary>", '', row['text'], '', '</details>', '']
     (output / 'report.md').write_text('\n'.join(lines), encoding='utf-8')
 
 
@@ -269,8 +316,11 @@ def main():
                         ref = cache / ('models--' + repo) / 'refs/main'
                         if ref.is_file():
                             metadata['model_revisions'][repo.replace('--', '/')] = ref.read_text().strip()
-                    write_report(args.output, metadata, records)
+                    write_results(args.output, metadata, records)
+                write_report(args.output, metadata, records)
     except Exception as exc:
+        if records:
+            write_report(args.output, metadata, records)
         (args.output / 'error.txt').write_text(str(exc) + '\n', encoding='utf-8')
         raise
 
