@@ -397,7 +397,7 @@ def write_svg_scatter(path: Path, points: list[dict]):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">',
         f'<rect width="{w}" height="{h}" rx="12" fill="#ffffff" stroke="#e5e7eb"/>',
         '<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">HONOR Pad 10 (ru20): скорость (RTF, лог. шкала) vs точность (WER)</text>',
-        '<text x="28" y="58" font-size="12.5" fill="#4b5563">18 замеров на SM7550 (Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU, TinyASR — ARM64 NEON/i8mm). Размер маркера условно отражает размер пакета.</text>',
+        '<text x="28" y="58" font-size="12.5" fill="#4b5563">HONOR SM7550, Android 16, 4 потока CPU; Gemma 4 — GPU, TinyASR — ARM64. Размер маркера соответствует размеру пакета условно.</text>',
     ]
     # legend row
     legend = [
@@ -1411,6 +1411,7 @@ def main():
             {"label": "Whisper small", "sub": f"375 МБ · {fmt_pct(hb['ru20']['whisper_small']['wer_pct'])}", "rtf": hb["ru20"]["whisper_small"]["rtf"], "wer": hb["ru20"]["whisper_small"]["wer_pct"], "color": "#ea580c", "r": 7.0, "dx": -16, "dy": -26, "anchor": "end"},
             {"label": "Gemma 4 E4B (GPU)", "sub": f"3,66 ГБ · {fmt_pct(hb['ru20']['gemma_e4b_gpu']['wer_pct'])}", "rtf": hb["ru20"]["gemma_e4b_gpu"]["rtf"], "wer": hb["ru20"]["gemma_e4b_gpu"]["wer_pct"], "color": "#7c3aed", "r": 11.5, "dx": -26, "dy": -40, "anchor": "end"},
             {"label": "Whisper turbo", "sub": f"1,04 ГБ · {fmt_pct(hb['ru20']['whisper_turbo']['wer_pct'])}", "rtf": hb["ru20"]["whisper_turbo"]["rtf"], "wer": hb["ru20"]["whisper_turbo"]["wer_pct"], "color": "#ea580c", "r": 8.5, "dx": -88, "dy": -4, "anchor": "end"},
+            {"label": "ML-v2 INT4 sym4", "sub": "RTF 0,770 · 4,1%", "rtf": 0.770, "wer": 100 * 16 / 389, "color": "#0891b2", "r": 6.5, "dx": -290, "dy": 30, "anchor": "end"},
             {"label": "ML-v2 INT4 (база)", "sub": f"578 МБ · {fmt_pct(hb['ru20']['gigaam_v2_int4']['wer_pct'])}", "rtf": hb["ru20"]["gigaam_v2_int4"]["rtf"], "wer": hb["ru20"]["gigaam_v2_int4"]["wer_pct"], "color": "#1d4ed8", "r": 7.5, "dx": -72, "dy": 38, "anchor": "end"},
             {"label": "ML-v2 INT8", "sub": f"847 МБ · {fmt_pct(dim['giga']['summary']['wer']*100)}", "rtf": dim["giga"]["summary"]["rtf"], "wer": dim["giga"]["summary"]["wer"]*100, "color": "#1d4ed8", "r": 8.2, "dx": 8, "dy": 38, "anchor": "end"},
         ],
