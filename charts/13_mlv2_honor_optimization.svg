@@ -28,9 +28,9 @@
 <text x="524" y="148.8" font-size="10" font-weight="600" fill="#dc2626" text-anchor="end">реальное время (246,6 с)</text>
 <line x1="214.7" y1="158" x2="214.7" y2="408.0" stroke="#d1d5db" stroke-dasharray="3,3"/>
 <polyline points="98.7,176 98.7,167 322,167 336,184" fill="none" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="3,2"/>
-<line x1="485.3" y1="325.8" x2="452.0" y2="200.0" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="3,2"/>
+<line x1="485.3" y1="325.8" x2="485.3" y2="200.0" stroke="#16a34a" stroke-width="1.2" stroke-dasharray="3,2"/>
 <rect x="336" y="174" width="176" height="26" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
-<text x="424" y="190.5" font-size="10.8" font-weight="700" fill="#166534" text-anchor="middle">204,0 → 56,5 с (−3,6×)</text>
+<text x="424" y="190.5" font-size="10.8" font-weight="700" fill="#166534" text-anchor="middle">204,0 → 56,5 с (÷3,6)</text>
 <rect x="76.7" y="197.8" width="44.0" height="210.2" rx="3" fill="#94a3b8"/>
 <text x="98.7" y="191.8" font-size="10.8" font-weight="700" fill="#334155" text-anchor="middle">204,0</text>
 <text x="98.7" y="424.0" font-size="11.5" font-weight="700" fill="#1f2937" text-anchor="middle">base</text>
@@ -83,7 +83,7 @@
 <rect x="648.0" y="150" width="43.4" height="21" rx="4" fill="#2563eb"/>
 <text x="698.4" y="164.5" font-size="11" font-weight="700" fill="#1d4ed8">1,87–2,01 с</text>
 <rect x="780" y="148" width="136" height="23" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
-<text x="848" y="163" font-size="10.5" font-weight="700" fill="#166534" text-anchor="middle">−5,2…5,6× быстрее</text>
+<text x="848" y="163" font-size="10.5" font-weight="700" fill="#166534" text-anchor="middle">в 5,2–5,6× быстрее</text>
 <text x="574" y="191" font-size="10.2" fill="#6b7280">Офлайн-граф ARM64 + NO_OPT снимают ~8,5 с на старте</text>
 <line x1="574" y1="208" x2="932" y2="208" stroke="#e5e7eb"/>
 <text x="574" y="232" font-size="13.5" font-weight="700" fill="#1f2937">RTF vs окно чанка (обновление текста)</text>
