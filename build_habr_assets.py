@@ -888,8 +888,8 @@ def write_svg_decision_flowchart(path: Path):
     """10: Bookmarkable 10-second decision guide for Android offline ASR (late 2026)."""
     w, h = 1000, 500
     cards = [
-        ("#1d4ed8", "#eff6ff", "Русский или RU + EN", "новый проект, лучший выбор", "GigaAM-v4 e2e + zipformer-ru", "253 + 29 МБ · 3,9% RU / 4,8% EN", "MIT, 20× RT; в редких брендах ошибается"),
-        ("#2563eb", "#eff6ff", "Только русский (уже в проде)", "готовый sherpa-onnx, меньше RAM", "GigaAM-v3 e2e", "226 МБ · 4,1% WER · 404 МиБ RAM", "F1 пункт. 91,6%; нет смысла срочно мигрировать"),
+        ("#1d4ed8", "#eff6ff", "Русский или RU + EN", "новый проект, с чего начать тест", "GigaAM-v4 e2e", "253 МБ · 3,9% RU / 4,8% EN · 20× RT", "MIT; в тесте файловый ONNX (умеет и в поток)"),
+        ("#2563eb", "#eff6ff", "Только русский", "готовый sherpa-onnx, меньше RAM", "GigaAM-v3 e2e", "226 МБ · 4,1% WER · 404 МиБ RAM", "F1 пункт. 91,6%; проверять на своих записях"),
         ("#0284c7", "#f0f9ff", "Русский + СНГ (kk/ky/uz)", "поток со знаками, 21 язык", "GigaAM-ML-v2 INT4", "578 МБ · 7,4% (11 яз.) · 160 мс", "Экономит ~224 МиБ vs INT8; следить за цифрами"),
         ("#059669", "#ecfdf5", "GPL-3.0, минимум веса", "мало RAM и слабый CPU", "TinyASR (движок Telegram)", "35 МБ* · 52 МиБ RAM · 44× RT", "Задавать язык явно; 6,7–6,9% WER на RU"),
         ("#7c3aed", "#faf5ff", "Уже есть LLM (20+ языков)", "или критичны IT-термины", "Gemma 4 E4B (LiteRT GPU)", "3,66 ГБ · 5,4% RU · F1 92,3%", "Обязательно указывать язык в промпте!"),
@@ -1411,7 +1411,7 @@ def main():
             {"label": "Whisper small", "sub": f"375 МБ · {fmt_pct(hb['ru20']['whisper_small']['wer_pct'])}", "rtf": hb["ru20"]["whisper_small"]["rtf"], "wer": hb["ru20"]["whisper_small"]["wer_pct"], "color": "#ea580c", "r": 7.0, "dx": -16, "dy": -26, "anchor": "end"},
             {"label": "Gemma 4 E4B (GPU)", "sub": f"3,66 ГБ · {fmt_pct(hb['ru20']['gemma_e4b_gpu']['wer_pct'])}", "rtf": hb["ru20"]["gemma_e4b_gpu"]["rtf"], "wer": hb["ru20"]["gemma_e4b_gpu"]["wer_pct"], "color": "#7c3aed", "r": 11.5, "dx": -26, "dy": -40, "anchor": "end"},
             {"label": "Whisper turbo", "sub": f"1,04 ГБ · {fmt_pct(hb['ru20']['whisper_turbo']['wer_pct'])}", "rtf": hb["ru20"]["whisper_turbo"]["rtf"], "wer": hb["ru20"]["whisper_turbo"]["wer_pct"], "color": "#ea580c", "r": 8.5, "dx": -88, "dy": -4, "anchor": "end"},
-            {"label": "ML-v2 INT4", "sub": f"578 МБ · {fmt_pct(hb['ru20']['gigaam_v2_int4']['wer_pct'])}", "rtf": hb["ru20"]["gigaam_v2_int4"]["rtf"], "wer": hb["ru20"]["gigaam_v2_int4"]["wer_pct"], "color": "#1d4ed8", "r": 7.5, "dx": -72, "dy": 38, "anchor": "end"},
+            {"label": "ML-v2 INT4 (база)", "sub": f"578 МБ · {fmt_pct(hb['ru20']['gigaam_v2_int4']['wer_pct'])}", "rtf": hb["ru20"]["gigaam_v2_int4"]["rtf"], "wer": hb["ru20"]["gigaam_v2_int4"]["wer_pct"], "color": "#1d4ed8", "r": 7.5, "dx": -72, "dy": 38, "anchor": "end"},
             {"label": "ML-v2 INT8", "sub": f"847 МБ · {fmt_pct(dim['giga']['summary']['wer']*100)}", "rtf": dim["giga"]["summary"]["rtf"], "wer": dim["giga"]["summary"]["wer"]*100, "color": "#1d4ed8", "r": 8.2, "dx": 8, "dy": 38, "anchor": "end"},
         ],
     )

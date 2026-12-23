@@ -118,7 +118,7 @@
 <text x="798.0" y="408.0" font-size="11.5" font-weight="700" fill="#111827" text-anchor="end">Whisper turbo</text>
 <text x="798.0" y="421.0" font-size="10" fill="#4b5563" text-anchor="end">1,04 ГБ · 4,9%</text>
 <line x1="879.0" y1="423.7" x2="811.0" y2="458.7" stroke="#9ca3af" stroke-width="1"/>
-<text x="807.0" y="461.7" font-size="11.5" font-weight="700" fill="#111827" text-anchor="end">ML-v2 INT4</text>
+<text x="807.0" y="461.7" font-size="11.5" font-weight="700" fill="#111827" text-anchor="end">ML-v2 INT4 (база)</text>
 <text x="807.0" y="474.7" font-size="10" fill="#4b5563" text-anchor="end">578 МБ · 4,1%</text>
 <line x1="905.0" y1="423.7" x2="917.0" y2="458.7" stroke="#9ca3af" stroke-width="1"/>
 <text x="913.0" y="461.7" font-size="11.5" font-weight="700" fill="#111827" text-anchor="end">ML-v2 INT8</text>
