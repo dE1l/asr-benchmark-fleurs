@@ -12,50 +12,42 @@
 <rect x="30" y="158" width="296" height="138" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
 <rect x="42" y="158" width="272" height="4" rx="2" fill="#1d4ed8"/>
 <text x="46" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Русский или RU + EN</text>
-<text x="46" y="203" font-size="10.8" fill="#64748b">новый проект, с чего начать тест</text>
+<text x="46" y="203" font-size="10.8" fill="#64748b">основной вариант, в т.ч. для нового проекта</text>
 <line x1="46" y1="214" x2="310" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
 <text x="46" y="236" font-size="13.5" font-weight="700" fill="#1d4ed8">→ GigaAM-v4 e2e</text>
 <text x="46" y="258" font-size="11.2" font-weight="600" fill="#1f2937">253 МБ · 3,9% RU / 4,8% EN · 20× RT</text>
-<text x="46" y="278" font-size="10.2" fill="#4b5563">MIT; в тесте файловый ONNX (умеет и в поток)</text>
-<rect x="352" y="158" width="296" height="138" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-<rect x="364" y="158" width="272" height="4" rx="2" fill="#2563eb"/>
-<text x="368" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Только русский</text>
-<text x="368" y="203" font-size="10.8" fill="#64748b">готовый sherpa-onnx, меньше RAM</text>
+<text x="46" y="278" font-size="10.2" fill="#4b5563">MIT; файловый ONNX, для &gt;30 с нужен VAD</text>
+<rect x="352" y="158" width="296" height="138" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+<rect x="364" y="158" width="272" height="4" rx="2" fill="#0284c7"/>
+<text x="368" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Русский + СНГ (kk/ky/uz)</text>
+<text x="368" y="203" font-size="10.8" fill="#64748b">поток со знаками, 21 язык</text>
 <line x1="368" y1="214" x2="632" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
-<text x="368" y="236" font-size="13.5" font-weight="700" fill="#2563eb">→ GigaAM-v3 e2e</text>
-<text x="368" y="258" font-size="11.2" font-weight="600" fill="#1f2937">226 МБ · 4,1% WER · 404 МиБ RAM</text>
-<text x="368" y="278" font-size="10.2" fill="#4b5563">F1 пункт. 91,6%; проверять на своих записях</text>
-<rect x="674" y="158" width="296" height="138" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
-<rect x="686" y="158" width="272" height="4" rx="2" fill="#0284c7"/>
-<text x="690" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Русский + СНГ (kk/ky/uz)</text>
-<text x="690" y="203" font-size="10.8" fill="#64748b">поток со знаками, 21 язык</text>
+<text x="368" y="236" font-size="13.5" font-weight="700" fill="#0284c7">→ GigaAM-ML-v2 INT4</text>
+<text x="368" y="258" font-size="11.2" font-weight="600" fill="#1f2937">578 МБ · 7,4% (11 яз.) · 160–1280 мс</text>
+<text x="368" y="278" font-size="10.2" fill="#4b5563">Старт ~1,9 с (sym); следить за цифрами</text>
+<rect x="674" y="158" width="296" height="138" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<rect x="686" y="158" width="272" height="4" rx="2" fill="#059669"/>
+<text x="690" y="186" font-size="13.5" font-weight="700" fill="#0f172a">GPL-3.0, минимум веса</text>
+<text x="690" y="203" font-size="10.8" fill="#64748b">мало RAM и слабый CPU</text>
 <line x1="690" y1="214" x2="954" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
-<text x="690" y="236" font-size="13.5" font-weight="700" fill="#0284c7">→ GigaAM-ML-v2 INT4</text>
-<text x="690" y="258" font-size="11.2" font-weight="600" fill="#1f2937">578 МБ · 7,4% (11 яз.) · 160 мс</text>
-<text x="690" y="278" font-size="10.2" fill="#4b5563">Экономит ~224 МиБ vs INT8; следить за цифрами</text>
-<rect x="30" y="318" width="296" height="138" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
-<rect x="42" y="318" width="272" height="4" rx="2" fill="#059669"/>
-<text x="46" y="346" font-size="13.5" font-weight="700" fill="#0f172a">GPL-3.0, минимум веса</text>
-<text x="46" y="363" font-size="10.8" fill="#64748b">мало RAM и слабый CPU</text>
-<line x1="46" y1="374" x2="310" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
-<text x="46" y="396" font-size="13.5" font-weight="700" fill="#059669">→ TinyASR (движок Telegram)</text>
-<text x="46" y="418" font-size="11.2" font-weight="600" fill="#1f2937">35 МБ* · 52 МиБ RAM · 44× RT</text>
-<text x="46" y="438" font-size="10.2" fill="#4b5563">Задавать язык явно; 6,7–6,9% WER на RU</text>
-<rect x="352" y="318" width="296" height="138" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
-<rect x="364" y="318" width="272" height="4" rx="2" fill="#7c3aed"/>
-<text x="368" y="346" font-size="13.5" font-weight="700" fill="#0f172a">Уже есть LLM (20+ языков)</text>
-<text x="368" y="363" font-size="10.8" fill="#64748b">или критичны IT-термины</text>
-<line x1="368" y1="374" x2="632" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
-<text x="368" y="396" font-size="13.5" font-weight="700" fill="#7c3aed">→ Gemma 4 E4B (LiteRT GPU)</text>
-<text x="368" y="418" font-size="11.2" font-weight="600" fill="#1f2937">3,66 ГБ · 5,4% RU · F1 92,3%</text>
-<text x="368" y="438" font-size="10.2" fill="#4b5563">Обязательно указывать язык в промпте!</text>
-<rect x="674" y="318" width="296" height="138" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
-<rect x="686" y="318" width="272" height="4" rx="2" fill="#ea580c"/>
-<text x="690" y="346" font-size="13.5" font-weight="700" fill="#0f172a">До ~100 языков без LLM</text>
-<text x="690" y="363" font-size="10.8" fill="#64748b">офлайн и приличная точность</text>
-<line x1="690" y1="374" x2="954" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
-<text x="690" y="396" font-size="13.5" font-weight="700" fill="#ea580c">→ Whisper large-v3-turbo</text>
-<text x="690" y="418" font-size="11.2" font-weight="600" fill="#1f2937">1,04 ГБ · 4,9% RU · RTF 0,84</text>
-<text x="690" y="438" font-size="10.2" fill="#4b5563">2 181 МиБ PSS; проверять нарезку &gt;30 с</text>
+<text x="690" y="236" font-size="13.5" font-weight="700" fill="#059669">→ TinyASR (движок Telegram)</text>
+<text x="690" y="258" font-size="11.2" font-weight="600" fill="#1f2937">35 МБ* · 52 МиБ RAM · 44× RT</text>
+<text x="690" y="278" font-size="10.2" fill="#4b5563">Задавать язык явно; 6,7–6,9% WER на RU</text>
+<rect x="191" y="318" width="296" height="138" rx="12" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.5"/>
+<rect x="203" y="318" width="272" height="4" rx="2" fill="#7c3aed"/>
+<text x="207" y="346" font-size="13.5" font-weight="700" fill="#0f172a">Уже есть LLM (20+ языков)</text>
+<text x="207" y="363" font-size="10.8" fill="#64748b">или критичны IT-термины</text>
+<line x1="207" y1="374" x2="471" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="207" y="396" font-size="13.5" font-weight="700" fill="#7c3aed">→ Gemma 4 E4B (LiteRT GPU)</text>
+<text x="207" y="418" font-size="11.2" font-weight="600" fill="#1f2937">3,66 ГБ · 5,4% RU · F1 92,3%</text>
+<text x="207" y="438" font-size="10.2" fill="#4b5563">Обязательно указывать язык в промпте!</text>
+<rect x="513" y="318" width="296" height="138" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<rect x="525" y="318" width="272" height="4" rx="2" fill="#ea580c"/>
+<text x="529" y="346" font-size="13.5" font-weight="700" fill="#0f172a">До ~100 языков без LLM</text>
+<text x="529" y="363" font-size="10.8" fill="#64748b">офлайн и приличная точность</text>
+<line x1="529" y1="374" x2="793" y2="374" stroke="#cbd5e1" stroke-dasharray="3,2"/>
+<text x="529" y="396" font-size="13.5" font-weight="700" fill="#ea580c">→ Whisper large-v3-turbo</text>
+<text x="529" y="418" font-size="11.2" font-weight="600" fill="#1f2937">1,04 ГБ · 4,9% RU · RTF 0,84</text>
+<text x="529" y="438" font-size="10.2" fill="#4b5563">2 181 МиБ PSS; проверять нарезку &gt;30 с</text>
 <text x="28" y="486" font-size="10.5" fill="#6b7280">*TinyASR: ~35,3 МБ сжат. / ~40,5 МБ расп. с Silero VAD (лицензия GPL-3.0-or-later на код и веса). Замеры на чистой начитанной речи FLEURS (ru20: 389 слов).</text>
 </svg>

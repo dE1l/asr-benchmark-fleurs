@@ -888,9 +888,8 @@ def write_svg_decision_flowchart(path: Path):
     """10: Bookmarkable 10-second decision guide for Android offline ASR (late 2026)."""
     w, h = 1000, 500
     cards = [
-        ("#1d4ed8", "#eff6ff", "Русский или RU + EN", "новый проект, с чего начать тест", "GigaAM-v4 e2e", "253 МБ · 3,9% RU / 4,8% EN · 20× RT", "MIT; в тесте файловый ONNX (умеет и в поток)"),
-        ("#2563eb", "#eff6ff", "Только русский", "готовый sherpa-onnx, меньше RAM", "GigaAM-v3 e2e", "226 МБ · 4,1% WER · 404 МиБ RAM", "F1 пункт. 91,6%; проверять на своих записях"),
-        ("#0284c7", "#f0f9ff", "Русский + СНГ (kk/ky/uz)", "поток со знаками, 21 язык", "GigaAM-ML-v2 INT4", "578 МБ · 7,4% (11 яз.) · 160 мс", "Экономит ~224 МиБ vs INT8; следить за цифрами"),
+        ("#1d4ed8", "#eff6ff", "Русский или RU + EN", "основной вариант, в т.ч. для нового проекта", "GigaAM-v4 e2e", "253 МБ · 3,9% RU / 4,8% EN · 20× RT", "MIT; файловый ONNX, для >30 с нужен VAD"),
+        ("#0284c7", "#f0f9ff", "Русский + СНГ (kk/ky/uz)", "поток со знаками, 21 язык", "GigaAM-ML-v2 INT4", "578 МБ · 7,4% (11 яз.) · 160–1280 мс", "Старт ~1,9 с (sym); следить за цифрами"),
         ("#059669", "#ecfdf5", "GPL-3.0, минимум веса", "мало RAM и слабый CPU", "TinyASR (движок Telegram)", "35 МБ* · 52 МиБ RAM · 44× RT", "Задавать язык явно; 6,7–6,9% WER на RU"),
         ("#7c3aed", "#faf5ff", "Уже есть LLM (20+ языков)", "или критичны IT-термины", "Gemma 4 E4B (LiteRT GPU)", "3,66 ГБ · 5,4% RU · F1 92,3%", "Обязательно указывать язык в промпте!"),
         ("#ea580c", "#fff7ed", "До ~100 языков без LLM", "офлайн и приличная точность", "Whisper large-v3-turbo", "1,04 ГБ · 4,9% RU · RTF 0,84", "2 181 МиБ PSS; проверять нарезку >30 с"),
@@ -915,12 +914,12 @@ def write_svg_decision_flowchart(path: Path):
     ]
 
     cw, ch = 296, 138
-    xs = [30, 352, 674]
+    row_xs = [[30, 352, 674], [191, 513]]
     ys = [158, 318]
     for idx, (accent, bg, qtitle, qsub, pick, stats, note) in enumerate(cards):
-        col = idx % 3
-        row = idx // 3
-        x, y = xs[col], ys[row]
+        row = 0 if idx < 3 else 1
+        col = idx if idx < 3 else idx - 3
+        x, y = row_xs[row][col], ys[row]
         lines.append(f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="12" fill="{bg}" stroke="{accent}" stroke-width="1.5"/>')
         lines.append(f'<rect x="{x + 12}" y="{y}" width="{cw - 24}" height="4" rx="2" fill="{accent}"/>')
         lines.append(f'<text x="{x + 16}" y="{y + 28}" font-size="13.5" font-weight="700" fill="#0f172a">{esc(qtitle)}</text>')
