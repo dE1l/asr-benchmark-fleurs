@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">
 <rect width="1000" height="500" rx="12" fill="#ffffff" stroke="#e5e7eb"/>
-<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Какой офлайн-ASR выбрать для Android в конце 2026 года</text>
+<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Какой офлайн-ASR выбрать для Android в 2027 году</text>
 <text x="28" y="58" font-size="12.5" fill="#4b5563">Шпаргалка по замерам на HONOR Pad 10 (Snapdragon SM7550, Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU)</text>
 <rect x="330" y="76" width="340" height="42" rx="21" fill="#0f172a"/>
 <text x="500" y="102" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">Что главное для вашего приложения?</text>
@@ -19,8 +19,8 @@
 <text x="46" y="278" font-size="10.2" fill="#4b5563">MIT; файловый ONNX, для &gt;30 с нужен VAD</text>
 <rect x="352" y="158" width="296" height="138" rx="12" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
 <rect x="364" y="158" width="272" height="4" rx="2" fill="#0284c7"/>
-<text x="368" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Русский + СНГ (kk/ky/uz)</text>
-<text x="368" y="203" font-size="10.8" fill="#64748b">поток со знаками, 21 язык</text>
+<text x="368" y="186" font-size="13.5" font-weight="700" fill="#0f172a">Многоязычный поток (21 язык)</text>
+<text x="368" y="203" font-size="10.8" fill="#64748b">живой текст со знаками (СНГ и Европа)</text>
 <line x1="368" y1="214" x2="632" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
 <text x="368" y="236" font-size="13.5" font-weight="700" fill="#0284c7">→ GigaAM-ML-v2 INT4</text>
 <text x="368" y="258" font-size="11.2" font-weight="600" fill="#1f2937">578 МБ · 7,4% (11 яз.) · 160–1280 мс</text>
@@ -28,7 +28,7 @@
 <rect x="674" y="158" width="296" height="138" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
 <rect x="686" y="158" width="272" height="4" rx="2" fill="#059669"/>
 <text x="690" y="186" font-size="13.5" font-weight="700" fill="#0f172a">GPL-3.0, минимум веса</text>
-<text x="690" y="203" font-size="10.8" fill="#64748b">мало RAM и слабый CPU</text>
+<text x="690" y="203" font-size="10.8" fill="#64748b">мало RAM, языки отдельными пакетами</text>
 <line x1="690" y1="214" x2="954" y2="214" stroke="#cbd5e1" stroke-dasharray="3,2"/>
 <text x="690" y="236" font-size="13.5" font-weight="700" fill="#059669">→ TinyASR (движок Telegram)</text>
 <text x="690" y="258" font-size="11.2" font-weight="600" fill="#1f2937">35 МБ* · 52 МиБ RAM · 44× RT</text>

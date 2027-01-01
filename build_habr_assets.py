@@ -889,8 +889,8 @@ def write_svg_decision_flowchart(path: Path):
     w, h = 1000, 500
     cards = [
         ("#1d4ed8", "#eff6ff", "Русский или RU + EN", "основной вариант, в т.ч. для нового проекта", "GigaAM-v4 e2e", "253 МБ · 3,9% RU / 4,8% EN · 20× RT", "MIT; файловый ONNX, для >30 с нужен VAD"),
-        ("#0284c7", "#f0f9ff", "Русский + СНГ (kk/ky/uz)", "поток со знаками, 21 язык", "GigaAM-ML-v2 INT4", "578 МБ · 7,4% (11 яз.) · 160–1280 мс", "Старт ~1,9 с (sym); следить за цифрами"),
-        ("#059669", "#ecfdf5", "GPL-3.0, минимум веса", "мало RAM и слабый CPU", "TinyASR (движок Telegram)", "35 МБ* · 52 МиБ RAM · 44× RT", "Задавать язык явно; 6,7–6,9% WER на RU"),
+        ("#0284c7", "#f0f9ff", "Многоязычный поток (21 язык)", "живой текст со знаками (СНГ и Европа)", "GigaAM-ML-v2 INT4", "578 МБ · 7,4% (11 яз.) · 160–1280 мс", "Старт ~1,9 с (sym); следить за цифрами"),
+        ("#059669", "#ecfdf5", "GPL-3.0, минимум веса", "мало RAM, языки отдельными пакетами", "TinyASR (движок Telegram)", "35 МБ* · 52 МиБ RAM · 44× RT", "Задавать язык явно; 6,7–6,9% WER на RU"),
         ("#7c3aed", "#faf5ff", "Уже есть LLM (20+ языков)", "или критичны IT-термины", "Gemma 4 E4B (LiteRT GPU)", "3,66 ГБ · 5,4% RU · F1 92,3%", "Обязательно указывать язык в промпте!"),
         ("#ea580c", "#fff7ed", "До ~100 языков без LLM", "офлайн и приличная точность", "Whisper large-v3-turbo", "1,04 ГБ · 4,9% RU · RTF 0,84", "2 181 МиБ PSS; проверять нарезку >30 с"),
     ]
@@ -898,7 +898,7 @@ def write_svg_decision_flowchart(path: Path):
     lines = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif">',
         f'<rect width="{w}" height="{h}" rx="12" fill="#ffffff" stroke="#e5e7eb"/>',
-        '<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Какой офлайн-ASR выбрать для Android в конце 2026 года</text>',
+        '<text x="28" y="36" font-size="19" font-weight="700" fill="#111827">Какой офлайн-ASR выбрать для Android в 2027 году</text>',
         '<text x="28" y="58" font-size="12.5" fill="#4b5563">Шпаргалка по замерам на HONOR Pad 10 (Snapdragon SM7550, Android 16, 4 потока CPU; Gemma 4 — GPU+AudioCPU)</text>',
 
         # Root question box
